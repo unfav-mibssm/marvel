@@ -1,7 +1,7 @@
 // admin.js — the dashboard. Only mibsamonline@gmail.com can read anything (enforced by firestore.rules, not just this file).
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.3.0/firebase-app.js';
 import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/13.3.0/firebase-auth.js';
-import { getFirestore, collection, doc, getDoc, getDocs, query, where, orderBy, limit, startAfter, onSnapshot, runTransaction, increment, Timestamp } from 'https://www.gstatic.com/firebasejs/13.3.0/firebase-firestore.js';
+import { getFirestore, collection, doc, getDoc, getDocs, query, where, orderBy, limit, startAfter, onSnapshot, runTransaction, increment, Timestamp, updateDoc } from 'https://www.gstatic.com/firebasejs/13.3.0/firebase-firestore.js';
 import * as C from './admin-core.js';
 
 const MV = window.MV, VERSION = '1.0.0';
@@ -9,7 +9,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const nf = n => Math.round(Number(n || 0)).toLocaleString('en-IN');
 const S = { days: {}, contents: {}, range: 'all', custom: {}, live: [], liveOk: false, liveErr: '', lastRollup: null, rollupErr: '', loadErr: '', loaded: false,
-            tab: 'overview', liveType: 'all', liveQ: '', rankTab: 'movies', seen: null, denied: '', keyByCid: {}, timers: [], unsub: null, sel: null, q: '' };
+            tab: 'overview', liveType: 'all', liveQ: '', rankTab: 'movies', seen: null, denied: '', keyByCid: {}, timers: [], unsub: null, sel: null, q: '', reports: [], repErr: '', repStatus: 'all', repQ: '', repSort: 'new', unsubRep: null };
 let auth, db, rolling = false, started = false;
 
 function errMsg(e) {
@@ -42,7 +42,7 @@ try {
     S.denied = ''; start(user);
   });
 } catch (e) { showGate('Could not start Firebase: ' + esc(e.message)); }
-function stop() { started = false; S.timers.forEach(clearInterval); S.timers = []; if (S.unsub) { S.unsub(); S.unsub = null; } S.loaded = false; S.live = []; S.seen = null; }
+function stop() { started = false; S.timers.forEach(clearInterval); S.timers = []; if (S.unsub) { S.unsub(); S.unsub = null; } if (S.unsubRep) { S.unsubRep(); S.unsubRep = null; } S.loaded = false; S.live = []; S.seen = null; S.reports = []; }
 
 async function start(user) {
   if (started) return; started = true;
@@ -52,7 +52,7 @@ async function start(user) {
   Object.keys(window.META || {}).forEach(k => { S.keyByCid[MV.contentId(k)] = k; });
   try { await loadAll(); S.loadErr = ''; } catch (e) { S.loadErr = errMsg(e); }
   S.loaded = true; renderActive();
-  startLive(); runRollup(false);
+  startLive(); startReports(); setHead(); runRollup(false);
   S.timers.push(setInterval(() => { if (!document.hidden && started) runRollup(false); }, 120000), setInterval(tickRel, 30000));
 }
 
@@ -119,7 +119,7 @@ $('#tabs').onclick = e => { const b = e.target.closest('[data-tab]'); if (b) set
 function setTab(t) {
   S.tab = t; $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
   $$('.tab').forEach(s => { s.hidden = s.id !== 'tab-' + t; });
-  $('#filters').hidden = !['overview', 'rank', 'trends', 'content'].includes(t); renderActive();
+  $('#filters').hidden = !['overview', 'rank', 'trends', 'content'].includes(t); setHead(); renderActive();
 }
 $('#range').onchange = e => { S.range = e.target.value; $('#custom').hidden = S.range !== 'custom'; renderActive(); };
 $('#c-from').onchange = e => { S.custom.from = e.target.value; renderActive(); };
@@ -129,7 +129,7 @@ const curAgg = () => C.sumRange(S.days, curRange());
 function effRange() { const r = curRange(), k = Object.keys(S.days).sort(), t = C.todayKey(); return { from: r.from || k[0] || t, to: r.to || t }; }
 const rangeLabel = () => S.range === 'all' ? 'All time' : { today: 'Today', yesterday: 'Yesterday', last7: 'Last 7 days', last30: 'Last 30 days', thisMonth: 'This month', lastMonth: 'Last month', custom: 'Custom range' }[S.range];
 function renderActive() {
-  ({ overview: renderOverview, live: renderLive, rank: renderRank, trends: renderTrends, history: renderHistory, content: renderContent, settings: renderSettings }[S.tab] || renderOverview)();
+  ({ overview: renderOverview, live: renderLive, rank: renderRank, trends: renderTrends, history: renderHistory, content: renderContent, reports: renderReports, settings: renderSettings }[S.tab] || renderOverview)();
 }
 
 /* ---------------- small UI pieces ---------------- */
@@ -335,4 +335,53 @@ function renderSettings() {
     <p style="margin:16px 0;font-size:12px;color:var(--mut);line-height:1.6">The only authorised account is fixed in <code>firestore.rules</code> and cannot be changed from this page.</p>
     <button class="btn red" id="s-out">Logout</button></div>`;
   $('#s-out').onclick = () => signOut(auth);
+}
+
+/* ---------------- Page headings ---------------- */
+const HEADS = { overview: ['Overview', 'Real download-click numbers from your website.'], live: ['Live activity', 'New clicks appear here the moment someone presses Download.'],
+  rank: ['Rankings', 'Most downloaded movies, series and episodes.'], trends: ['Trends', 'Charts for activity, quality, language and peak hours.'],
+  history: ['Download history', 'Every click ever recorded, newest first.'], content: ['Content insights', 'Open any movie or series to see its own numbers.'],
+  reports: ['Broken-link reports', 'Problems reported by visitors. Mark each one as you handle it.'], settings: ['Settings', 'Account and connection.'] };
+function setHead() { const h = HEADS[S.tab] || HEADS.overview; $('#page-head').innerHTML = `<div class="eyebrow">ADMIN</div><h1>${h[0]}</h1><p>${h[1]}</p>`; }
+
+/* ---------------- Broken-link reports (sent by visitors from the Report page) ---------------- */
+function startReports() {
+  const q = query(collection(db, 'reports'), orderBy('createdAt', 'desc'), limit(100));
+  S.unsubRep = onSnapshot(q, snap => {
+    S.reports = snap.docs.map(d => { const x = d.data(); return { id: d.id, ...x, _ts: x.createdAt ? x.createdAt.toDate() : new Date() }; });
+    S.repErr = ''; repBadge(); if (S.tab === 'reports') renderReportList();
+  }, e => { S.repErr = errMsg(e); if (S.tab === 'reports') renderReportList(); });
+}
+function repBadge() { const n = S.reports.filter(r => r.status === 'Pending').length, b = $('#rep-badge'); b.textContent = n; b.hidden = !n; }
+function renderReports() {
+  const el = $('#tab-reports');
+  if (!$('#rep-list')) {
+    el.innerHTML = `<div class="bar" id="rep-chips"></div><div class="bar"><input type="search" id="rep-q" placeholder="Search title or details…" style="flex:1;min-width:160px">
+      <select id="rep-sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select></div><div id="rep-list"></div>`;
+    $('#rep-q').oninput = e => { S.repQ = e.target.value; renderReportList(); };
+    $('#rep-sort').onchange = e => { S.repSort = e.target.value; renderReportList(); };
+    el.onclick = e => {
+      const c = e.target.closest('[data-rf]'); if (c) { S.repStatus = c.dataset.rf; renderReportList(); return; }
+      const b = e.target.closest('[data-rs]'); if (b) { const [id, st] = b.dataset.rs.split('|'); setReportStatus(id, st); }
+    };
+  }
+  renderReportList();
+}
+function renderReportList() {
+  const box = $('#rep-list'); if (!box) return;
+  const cnt = st => st === 'all' ? S.reports.length : S.reports.filter(r => r.status === st).length;
+  $('#rep-chips').innerHTML = ['all', 'Pending', 'Checking', 'Fixed', 'Invalid'].map(st => `<button class="chip ${S.repStatus === st ? 'on' : ''}" data-rf="${st}">${st === 'all' ? 'All' : st} · ${cnt(st)}</button>`).join('');
+  const q = S.repQ.toLowerCase().trim();
+  let rows = S.reports.filter(r => (S.repStatus === 'all' || r.status === S.repStatus) && (!q || (String(r.title) + ' ' + (r.details || '') + ' ' + (r.option || '')).toLowerCase().includes(q)));
+  if (S.repSort === 'old') rows = rows.slice().reverse();
+  const cls = { Pending: 'g', Checking: 'b', Fixed: 'ok', Invalid: '' };
+  box.innerHTML = (S.repErr ? `<div class="err">${esc(S.repErr)}</div>` : '') + (rows.length ? rows.map(r => `<div class="row"><div style="flex:1;min-width:0"><b>${esc(r.title)}</b>
+    <div class="tags"><span class="tag ${cls[r.status] ?? ''}">${esc(r.status)}</span>${r.option ? `<span class="tag">${esc(r.option)}</span>` : '<span class="tag">Whole title / not sure</span>'}</div>${r.details ? `<div class="rd">${esc(r.details)}</div>` : ''}</div>
+    <div class="tm">${C.fmtDate(r._ts)} · ${C.fmtTime(r._ts)}<em data-ts="${r._ts.getTime()}">${C.relTime(Date.now() - r._ts.getTime())}</em>
+    <div class="acts">${['Pending', 'Checking', 'Fixed', 'Invalid'].filter(x => x !== r.status).map(x => `<button class="btn sm" data-rs="${esc(r.id)}|${x}">${x === 'Fixed' ? '✓ ' : ''}${x}</button>`).join('')}</div></div></div>`).join('')
+    : '<div class="empty">No reports here. When a visitor reports a broken link it appears instantly.</div>');
+}
+async function setReportStatus(id, status) {
+  try { await updateDoc(doc(db, 'reports', id), { status, updatedAt: Timestamp.now() }); toast('Marked as ' + status); }
+  catch (e) { toast('Could not update: ' + errMsg(e)); }
 }
