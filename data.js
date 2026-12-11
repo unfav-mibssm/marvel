@@ -116,7 +116,7 @@ var SHEET_LINK = "https://docs.google.com/spreadsheets/d/1s0mSZsvLvDHRTmc97cC_uQ
         plot: r.plot || '', cast: r.cast || '', director: r.director || ''
       };
       info[key] = {
-        idx: order.length, banner: isYes(r.banner),
+        idx: order.length, banner: isYes(r.banner), linkName: r['link name'] || '',
         sections: [r['section 1'], r['section 2'], r['section 3']]
           .map(function (s) { return String(s || '').trim().toLowerCase(); }).filter(Boolean)
       };
@@ -129,7 +129,7 @@ var SHEET_LINK = "https://docs.google.com/spreadsheets/d/1s0mSZsvLvDHRTmc97cC_uQ
       var key = META[r.post] ? r.post : lc[String(r.post || '').toLowerCase()];
       if (!r.post || !r.link) { warn.push('Links row skipped, ' + (r.post ? 'no link' : 'no post') + ': ' + (r.post || r.link)); return; }
       if (!key) { warn.push('Links row names a post that does not exist: "' + r.post + '"'); return; }
-      (DL[key] = DL[key] || []).push({ q: r['button label'] || 'Download', audio: r.audio || '', url: tg(r.link) });
+      (DL[key] = DL[key] || []).push({ q: r['button label'] || 'Download', audio: r.audio || '', url: tg(r.link), broken: /^(broken|dead|down|bad|fixing)/i.test(r.status || '') });
       linkCount++;
     });
 
@@ -142,7 +142,7 @@ var SHEET_LINK = "https://docs.google.com/spreadsheets/d/1s0mSZsvLvDHRTmc97cC_uQ
         name: r['section name'], _i: i, order: parseFloat(r['home order']),
         color: COLORS[c.toLowerCase()] || (/^#[0-9a-f]{3,8}$/i.test(c) ? c : '#8888a0'),
         home: !isNo(r['show on home']),
-        page: page === 'phases' ? 'Phases' : (page === 'xmen' ? 'X-Men' : ''),
+        page: page === 'phases' ? 'Phases' : ((page === 'xmen' || page === 'collections' || page === 'collection') ? 'Collections' : ''),
         auto: /series/i.test(r['auto rule'] || '')
       };
     });
@@ -159,7 +159,7 @@ var SHEET_LINK = "https://docs.google.com/spreadsheets/d/1s0mSZsvLvDHRTmc97cC_uQ
         return s.auto ? SERIES_TYPES.indexOf(META[k].type) > -1 : info[k].sections.indexOf(nm) > -1;
       }).sort(byYear);
       list.forEach(function (k) { used[k] = true; });
-      return { id: 'sec-' + i, label: s.name, color: s.color, home: s.home, page: s.page, titles: list };
+      return { id: 'sec-' + i, label: s.name, color: s.color, home: s.home, page: s.page, auto: s.auto, titles: list };
     });
 
     order.forEach(function (k) {
@@ -167,6 +167,22 @@ var SHEET_LINK = "https://docs.google.com/spreadsheets/d/1s0mSZsvLvDHRTmc97cC_uQ
       if (!used[k]) warn.push('"' + k + '" is not in any section, so it only shows in Search.');
     });
 
+    /* short links like  yoursite/#wanda : uses the optional "Link name" column, otherwise the title */
+    var RESERVED = ['home', 'phases', 'browse', 'collections', 'report', 'watchlist', 'check', 'trackdebug'], k2h = {}, h2k = {};
+    function hs(s) { return String(s || '').toLowerCase().replace(/^#/, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+    order.forEach(function (k) {
+      var n = hs(info[k].linkName); if (!n) return;
+      if (h2k[n] || RESERVED.indexOf(n) > -1) { warn.push('Link name "' + n + '" is already used, so "' + k + '" got an automatic one.'); return; }
+      h2k[n] = k; k2h[k] = n;
+    });
+    order.forEach(function (k) {
+      if (k2h[k]) return;
+      var base = hs(k.replace(/\s*\(\d{4}\)\s*$/, '')) || 'title', n = base;
+      if (h2k[n] || RESERVED.indexOf(n) > -1) n = base + '-' + (META[k].year || order.indexOf(k));
+      while (h2k[n]) n += '-x';
+      h2k[n] = k; k2h[k] = n;
+    });
+    window.HASHES = { k2h: k2h, h2k: h2k };
     window.META = META;
     window.DOWNLOADS = DL;
     window.SECTIONS = SECTIONS;
