@@ -77,6 +77,17 @@
     }
     window.MVTrack = track;
 
+    // Broken-link report from the Report page. Add-only, status always "Pending". done(httpStatus) lets the page say thanks.
+    window.MVReport = function (d, done) {
+      try {
+        var f = { title: fv(String(d.title).slice(0, 200)), status: fv('Pending'), visitorId: fv(visitorId()) };
+        if (d.contentId) f.contentId = fv(String(d.contentId).slice(0, 150));
+        if (d.option) f.option = fv(String(d.option).slice(0, 150));
+        if (d.details) f.details = fv(String(d.details).slice(0, 600));
+        write('reports/' + rnd(20), f, 'createdAt', 'report', done);
+      } catch (e) { if (done) done(0); }
+    };
+
     function onClick(ev) {
       try {
         if (ev.type === 'auxclick' && ev.button !== 1) return;
