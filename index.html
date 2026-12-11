@@ -1,188 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0a0a0f">
-  <title>Marvel Hub — MCU & X-Men Collection</title>
-  <meta name="description" content="Browse and download the complete Marvel Cinematic Universe, X-Men, Spider-Man, and Netflix Defenders collection.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090c">
+<title>MarvelVault — MCU, X-Men, Spider-Man & more</title>
+<meta name="description" content="Browse the complete Marvel library: MCU phases, X-Men, Spider-Man, Defenders and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="boot-loader"><span class="brand"><b>MV</b>MARVEL<em>VAULT</em></span></div>
 
-<div id="boot-loader"><div class="boot-logo">MARVEL<span>Hub</span></div></div>
-
-<!-- ═══════════════════════════════════════════════
-     TOP NAVIGATION
-════════════════════════════════════════════════ -->
-<nav id="topnav">
-  <div class="nav-logo no-select" onclick="showPage('home')">
-    MARVEL<span>Hub</span>
+<header class="top">
+  <a class="brand" href="#" data-go="home"><b>MV</b>MARVEL<em>VAULT</em></a>
+  <nav class="nav">
+    <button data-page="home" data-go="home" class="active">HOME</button>
+    <button data-page="phases" data-go="phases">MCU PHASES</button>
+    <button data-page="browse" data-go="browse">BROWSE ALL</button>
+    <button data-page="collections" data-go="collections">COLLECTIONS</button>
+    <button data-page="report" data-go="report">REPORT LINK</button>
+  </nav>
+  <div class="actions">
+    <button class="icon" aria-label="Search" id="btn-search">⌕</button>
+    <button class="icon" aria-label="Watchlist" data-go="watchlist" data-page="watchlist">♡<span class="n" id="wlcount">0</span></button>
   </div>
+</header>
 
-  <ul class="nav-links">
-    <li><a href="#" id="nav-home"      onclick="event.preventDefault();showPage('home')"      class="active">Home</a></li>
-    <li><a href="#" id="nav-phases"    onclick="event.preventDefault();showPage('phases')">Phases</a></li>
-    <li><a href="#" id="nav-xmen"      onclick="event.preventDefault();showPage('xmen')">X-Men</a></li>
-    <li><a href="#" id="nav-watchlist" onclick="event.preventDefault();showPage('watchlist')">Watchlist</a></li>
-  </ul>
+<main>
+  <section class="page active" id="home"><div class="hero" id="hero"></div><div id="homerows"></div></section>
 
-  <div class="nav-right">
-    <div class="nav-search-wrap">
-      <svg class="nav-search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-      </svg>
-      <input id="nav-search" type="search" placeholder="Search titles, cast…" autocomplete="off" spellcheck="false">
+  <section class="page" id="phases">
+    <div class="heading"><div class="eyebrow">MARVEL CINEMATIC UNIVERSE</div><h1>MCU — Phase by phase</h1><p>MCU movies and series grouped by phase, ordered by release year.</p></div>
+    <div id="phasecontent"></div>
+  </section>
+
+  <section class="page" id="browse">
+    <div class="heading"><div class="eyebrow">THE COMPLETE LIBRARY</div><h1>Browse all titles</h1><p>Search every movie and series in one place.</p></div>
+    <div class="searchbox">
+      <div class="searchline"><input id="query" type="search" placeholder="Search title, actor, genre..." autocomplete="off"><button class="btn" id="btn-find">SEARCH</button></div>
+      <div class="filters">
+        <button class="filter active" data-filter="all">ALL</button><button class="filter" data-filter="movie">MOVIES</button>
+        <button class="filter" data-filter="series">SERIES</button><button class="filter" data-filter="animated">ANIMATED</button><button class="filter" data-filter="special">SPECIALS</button>
+      </div>
     </div>
+    <p class="sub" id="count"></p><div class="grid" id="browsegrid"></div>
+  </section>
 
-    <button class="watchlist-nav-btn" onclick="showPage('watchlist')" style="display:flex;align-items:center;gap:6px;background:var(--glass);border:1px solid var(--glass-border);border-radius:20px;color:var(--text-muted);font-size:12px;font-weight:500;padding:7px 12px;cursor:pointer;white-space:nowrap;transition:all 0.2s;">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-      </svg>
-      <span></span>
-      <span class="wl-count">0</span>
-    </button>
-  </div>
+  <section class="page" id="collections">
+    <div class="heading"><div class="eyebrow">EXPLORE BY UNIVERSE</div><h1>Collections</h1><p>X-Men, Spider-Man, Defenders and more — each in one place.</p></div>
+    <div class="collections" id="colcards"></div><div id="colresults"></div>
+  </section>
+
+  <section class="page" id="report">
+    <div class="heading"><div class="eyebrow">HELP KEEP THE LIBRARY WORKING</div><h1>Report a broken link</h1><p>Tell us which title or download option is not working. We read every report.</p></div>
+    <form class="reportbox" id="reportform" autocomplete="off">
+      <label for="r-title">Movie / series title</label>
+      <input class="field" id="r-title" list="titlelist" required placeholder="Start typing a title…"><datalist id="titlelist"></datalist>
+      <label for="r-opt">Which download option?</label>
+      <select class="field" id="r-opt"><option value="">Not sure / whole title</option></select>
+      <label for="r-det">Details (optional)</label>
+      <textarea class="field" id="r-det" maxlength="500" placeholder="What happened?"></textarea>
+      <p class="sub" style="margin-left:0">No name or email is collected.</p>
+      <button class="btn" type="submit">SEND REPORT ↗</button>
+    </form>
+  </section>
+
+  <section class="page" id="watchlist">
+    <div class="heading"><div class="eyebrow">YOUR SAVED TITLES</div><h1>My watchlist</h1><p>Titles saved with the heart button. Stored on this device only.</p></div>
+    <div class="grid" id="wlgrid"></div>
+  </section>
+
+  <footer><span>MARVELVAULT — T.ME/MCU_CINE</span><span> · MOBILE + DESKTOP</span></footer>
+</main>
+
+<nav class="mobile">
+  <button data-page="home" data-go="home" class="active"><span>⌂</span>HOME</button>
+  <button data-page="phases" data-go="phases"><span>◷</span>PHASES</button>
+  <button data-page="browse" data-go="browse"><span>⌕</span>BROWSE</button>
+  <button data-page="collections" data-go="collections"><span>✦</span>COLLECTIONS</button>
+  <button data-page="report" data-go="report"><span>⚑</span>REPORT</button>
 </nav>
 
-<!-- ═══════════════════════════════════════════════
-     HOME PAGE
-════════════════════════════════════════════════ -->
-<div id="home-page" class="page active">
-  <div id="hero"></div>
-  <div id="home-rows"></div>
-</div>
+<div class="modalwrap" id="modal"><div class="modal" id="modalbox"></div></div>
+<div class="toast" id="toast"></div>
 
-<!-- ═══════════════════════════════════════════════
-     SEARCH PAGE
-════════════════════════════════════════════════ -->
-<div id="search-page" class="page">
-  <div class="search-page-header">
-    <h1 class="search-page-title" id="search-page-heading">Browse All Titles</h1>
-    <p class="search-page-sub"><span id="search-result-count"></span></p>
-  </div>
-
-  <div class="search-filters">
-    <button class="filter-pill active" data-filter="all"      onclick="setSearchFilter('all')">All</button>
-    <button class="filter-pill"        data-filter="movie"    onclick="setSearchFilter('movie')">Movies</button>
-    <button class="filter-pill"        data-filter="series"   onclick="setSearchFilter('series')">Series</button>
-    <button class="filter-pill"        data-filter="animated" onclick="setSearchFilter('animated')">Animated</button>
-    <button class="filter-pill"        data-filter="special"  onclick="setSearchFilter('special')">Specials</button>
-  </div>
-
-  <div class="search-results-grid" id="search-grid"></div>
-
-  <div class="search-empty" id="search-empty" style="display:none">
-    <div class="search-empty-icon">🔍</div>
-    <div class="search-empty-title">No results found</div>
-    <div class="search-empty-sub">Try a different title, actor, or genre</div>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════════════════
-     PHASES PAGE
-════════════════════════════════════════════════ -->
-<div id="phases-page" class="page">
-  <div class="phases-hero">
-    <h1 class="phases-hero-title">MCU Phases</h1>
-    <p class="phases-hero-sub">The complete Marvel Cinematic Universe — all phases, all titles</p>
-  </div>
-  <div id="phases-content"></div>
-</div>
-
-<!-- ═══════════════════════════════════════════════
-     X-MEN PAGE
-════════════════════════════════════════════════ -->
-<div id="xmen-page" class="page">
-  <h1 class="xmen-page-title">X-Men Universe</h1>
-  <p class="xmen-page-sub">The complete X-Men franchise, Deadpool, and Spider-Man across generations</p>
-  <div id="xmen-content"></div>
-</div>
-
-<!-- ═══════════════════════════════════════════════
-     WATCHLIST PAGE
-════════════════════════════════════════════════ -->
-<div id="watchlist-page" class="page">
-  <div class="watchlist-page-header">
-    <h1 class="watchlist-page-title">My Watchlist</h1>
-    <button class="clear-watchlist-btn" onclick="clearWatchlist()">Clear All</button>
-  </div>
-  <div id="watchlist-content"></div>
-  <div id="watchlist-empty" class="watchlist-empty" style="display:none">
-    <div class="watchlist-empty-icon">🎬</div>
-    <div class="watchlist-empty-title">Your watchlist is empty</div>
-    <div class="watchlist-empty-sub">Tap the ♥ on any title to save it here</div>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════════════════
-     DETAIL MODAL
-════════════════════════════════════════════════ -->
-<div id="modal-overlay" role="dialog" aria-modal="true">
-  <div id="modal"></div>
-</div>
-
-<!-- ═══════════════════════════════════════════════
-     TOAST
-════════════════════════════════════════════════ -->
-<div id="toast" role="status" aria-live="polite"></div>
-
-<!-- ═══════════════════════════════════════════════
-     BOTTOM NAV (mobile)
-════════════════════════════════════════════════ -->
-<nav id="bottom-nav" aria-label="Main navigation">
-  <div class="bnav-inner">
-
-    <button class="bnav-btn active" data-page="home" onclick="showPage('home')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-        <polyline points="9 22 9 12 15 12 15 22"/>
-      </svg>
-      Home
-    </button>
-
-    <button class="bnav-btn" data-page="phases" onclick="showPage('phases')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <polygon points="12 2 2 7 12 12 22 7 12 2"/>
-        <polyline points="2 17 12 22 22 17"/>
-        <polyline points="2 12 12 17 22 12"/>
-      </svg>
-      Phases
-    </button>
-
-    <button class="bnav-btn" data-page="search" onclick="showPage('search')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <circle cx="11" cy="11" r="8"/>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
-      </svg>
-      Search
-    </button>
-
-    <button class="bnav-btn" data-page="xmen" onclick="showPage('xmen')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <circle cx="12" cy="12" r="10"/>
-        <line x1="8" y1="8" x2="16" y2="16"/>
-        <line x1="16" y1="8" x2="8" y2="16"/>
-      </svg>
-      X-Men
-    </button>
-
-    <button class="bnav-btn" data-page="watchlist" onclick="showPage('watchlist')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-      </svg>
-      <span class="bnav-badge" style="display:none">0</span>
-      Watchlist
-    </button>
-
-  </div>
-</nav>
-
-<!-- Scripts -->
 <script src="backup.js"></script>
 <script src="data.js"></script>
 <script src="app.js"></script>
-<!-- optional download statistics: if these two files fail, the website works exactly the same -->
+<!-- optional download statistics + report sending: if these fail, the website works exactly the same -->
 <script src="firebase-config.js" defer></script>
 <script src="tracker.js" defer></script>
 </body>
