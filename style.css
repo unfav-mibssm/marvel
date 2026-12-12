@@ -12,13 +12,13 @@ button,input,textarea,select{font:inherit}button{cursor:pointer}
 .nav button.active,.mobile button.active{color:#fff}
 .nav button.active{border-bottom:2px solid var(--red);padding-bottom:9px}
 .actions{display:flex;gap:8px}
-.icon{position:relative;width:39px;height:39px;border:1px solid var(--line);border-radius:10px;background:#17171d;color:#fff;font-size:20px}
+.icon{position:relative;width:39px;height:39px;border:1px solid var(--line);border-radius:10px;background:#17171d;color:#fff;font-size:20px;display:grid;place-items:center;padding:0}
 .icon .n{position:absolute;top:-6px;right:-6px;background:var(--red);font:800 9px 'DM Sans';border-radius:9px;padding:2px 5px;display:none}.icon .n.on{display:block}
 main{max-width:1500px;margin:auto;padding:0 4% 90px}
 .page{display:none}.page.active{display:block;animation:fade .3s ease both}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 /* hero */
-.hero{height:min(68vh,660px);min-height:470px;margin:20px 0 40px;border:1px solid #ffffff15;border-radius:19px;overflow:hidden;position:relative;background:#18181f}
+.hero{height:min(78vh,760px);min-height:520px;margin:20px 0 40px;border:1px solid #ffffff15;border-radius:19px;overflow:hidden;position:relative;background:#18181f}
 .hero-art{position:absolute;inset:0}
 .hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;opacity:0;transition:opacity .6s}
 .hero-art img.ld{opacity:1}.hero-art.fb img{filter:blur(16px);transform:scale(1.15)}.hero-art.fb img.ld{opacity:.55}
@@ -30,6 +30,9 @@ main{max-width:1500px;margin:auto;padding:0 4% 90px}
 .hero p{max-width:480px;color:#ccc;font-size:13px;line-height:1.7;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .btn{border:0;border-radius:8px;padding:11px 16px;background:var(--red);color:#fff;font-weight:800;font-size:11px}
 .btn.ghost{background:#ffffff18;border:1px solid #ffffff40}.btn:hover{filter:brightness(1.12)}
+/* icons: the six MarvelVault SVGs share one look */
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block;flex-shrink:0}
+.heart .ic{width:15px;height:15px}.btn .ic{width:15px;height:15px;display:inline-block;vertical-align:-3px;margin-right:6px}.btn.saved .ic{color:#ff5358}
 .hero-controls{position:absolute;z-index:3;right:22px;bottom:22px;display:flex;gap:7px;align-items:center}
 .hero-controls>button{border:1px solid #ffffff55;background:#09090c99;color:#fff;border-radius:50%;width:32px;height:32px}
 .dots{display:flex;gap:5px}.dots button{width:7px;height:7px;padding:0;border:0;background:#aaa;border-radius:9px;transition:.25s}.dots button.on{width:20px;background:var(--red)}
@@ -50,7 +53,7 @@ main{max-width:1500px;margin:auto;padding:0 4% 90px}
 .fallback{display:none;position:absolute;inset:0;place-items:center;text-align:center;padding:12px;font:900 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;background:radial-gradient(circle at 70% 20%,#ed1d2455,transparent 55%),#181820}
 .poster.noimg .fallback{display:grid}.poster.noimg strong{display:none}
 .pill{position:absolute;top:7px;left:7px;z-index:2;background:#09090cdd;padding:4px 6px;border-radius:4px;font-size:8px;text-transform:uppercase}
-.heart{position:absolute;right:6px;top:6px;z-index:3;border:1px solid #ffffff55;background:#09090cbb;color:#fff;border-radius:50%;width:27px;height:27px}.heart.saved{color:#ff5358}
+.heart{position:absolute;right:6px;top:6px;z-index:3;border:1px solid #ffffff55;background:#09090cbb;color:#fff;border-radius:50%;width:27px;height:27px;display:grid;place-items:center;padding:0}.heart.saved{color:#ff5358}
 .poster strong{position:absolute;z-index:2;bottom:8px;left:8px;right:8px;font:700 17px 'Barlow Condensed',sans-serif;text-transform:uppercase;line-height:1.05}
 .info{display:flex;justify-content:space-between;color:#aaa;font-size:9px;margin-top:7px;gap:6px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:20px 13px}
@@ -80,7 +83,7 @@ main{max-width:1500px;margin:auto;padding:0 4% 90px}
 .modal{width:min(820px,100%);max-height:92vh;overflow:auto;background:#131319;border:1px solid #444;border-radius:15px;position:relative;scrollbar-width:none;animation:up .3s ease both}
 .modal::-webkit-scrollbar{display:none}@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .close{position:absolute;right:12px;top:12px;z-index:5;background:#09090c;color:#fff;border:1px solid #555;border-radius:50%;width:34px;height:34px}
-.m-art{height:190px;position:relative;background:#18181f;overflow:hidden}
+.m-art{height:min(40vh,340px);position:relative;background:#18181f;overflow:hidden}
 .m-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}.m-art img.ld{opacity:.6}
 .m-art.fb img{filter:blur(18px);transform:scale(1.15)}.m-art.fb img.ld{opacity:.35}
 .m-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#131319,transparent 80%)}
@@ -111,16 +114,16 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:#777;font-size:9px;
 @media(max-width:850px){.nav{gap:12px}.nav button{font-size:9px}}
 @media(max-width:620px){
 .top{height:59px;padding:0 12px;gap:8px}.brand{font-size:20px}.nav{display:none}.actions{margin-left:auto}.icon{width:36px;height:36px}
-main{padding:0 12px 90px}.hero{height:560px;min-height:0;margin:12px 0 30px}
+main{padding:0 12px 90px}.hero{height:620px;min-height:0;margin:12px 0 30px}
 .hero-art:after{background:linear-gradient(0deg,#09090c 2%,#09090cd9 42%,#09090c12)}
 .hero-copy{padding:0 18px 28px}.hero h1{font-size:60px}.hero p{font-size:11px}.hero-controls{top:14px;bottom:auto;right:12px}
 .section{margin-bottom:29px}.section h2{font-size:24px}.row{grid-auto-columns:120px;gap:10px}
 .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px}.poster strong{font-size:14px}.pill{font-size:7px}.heart{width:24px;height:24px}
 .collections{grid-template-columns:1fr}.collection{min-height:125px}.heading{padding:28px 0 18px}.heading h1{font-size:43px}
 .searchbox{padding:10px}.searchline input{font-size:11px;padding:10px}.filter{padding:7px 8px;font-size:8px}
-.modalwrap{padding:0;align-items:flex-end}.modal{border-radius:15px 15px 0 0;max-height:94vh}.m-art{height:140px}
+.modalwrap{padding:0;align-items:flex-end}.modal{border-radius:15px 15px 0 0;max-height:94vh}.m-art{height:230px}
 .modalmain{grid-template-columns:100px 1fr;gap:12px;padding:0 12px 16px;margin-top:-55px}.modalcopy{padding:50px 0 0}.modalcopy h2{font-size:27px}.modalcopy p{font-size:10px}
 .downloads{padding:14px}.downloads-grid{grid-template-columns:1fr}
 .mobile{display:flex;position:fixed;z-index:25;bottom:0;left:0;right:0;height:65px;background:#101015f5;border-top:1px solid #ffffff15;justify-content:space-around;align-items:center;padding-bottom:env(safe-area-inset-bottom)}
-.mobile button{display:flex;flex-direction:column;gap:4px;align-items:center;font-size:8px;min-width:55px}.mobile span{font-size:17px}.mobile button.active span{color:var(--red)}
+.mobile button{display:flex;flex-direction:column;gap:4px;align-items:center;font-size:8px;min-width:55px}.mobile .ic{width:23px;height:23px}.mobile button.active .ic{color:var(--red)}
 footer{display:block;line-height:2}.toast{bottom:80px}}
