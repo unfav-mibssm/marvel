@@ -6,6 +6,15 @@ const S = { saved: store.get('mv_watchlist', []), page: 'home', filter: 'all', h
 const M = () => window.META || {};
 const titleOf = k => String(k).replace(/\s*\(\d{4}\)\s*$/, '');
 const typeLabel = t => /animated/i.test(t) ? 'Animated' : /special/i.test(t) ? 'Special' : t === 'Series' ? 'Series' : 'Movie';
+const IC = {
+  home: '<path d="m3.5 10.7 8.5-7 8.5 7"/><path d="M5.5 9.5v10h13v-10"/><path d="M9.5 19.5v-6h5v6"/>',
+  phases: '<rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 8h18M3 16h18"/><path d="M7 4.5v3.5M12 4.5v3.5M17 4.5v3.5"/><path d="M7 16v3.5M12 16v3.5M17 16v3.5"/><path d="M8.5 10.5h7"/>',
+  search: '<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/>',
+  collections: '<rect x="4" y="4" width="12" height="15" rx="2"/><path d="M8 8h4M8 12h4"/><path d="M8 2.5h10a2 2 0 0 1 2 2v13"/>',
+  report: '<path d="M6 21V3"/><path d="M6 4h12l-2.5 4L18 12H6"/>',
+  heart: '<path d="M20.2 8.8c0 4.1-8.2 10-8.2 10s-8.2-5.9-8.2-10A4.3 4.3 0 0 1 12 6.1a4.3 4.3 0 0 1 8.2 2.7Z"/>'
+};
+const ic = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
 const PAGES = ['home', 'phases', 'browse', 'collections', 'report', 'watchlist'];
 const tgSVG = n => `<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm4.962 7.224c.1 0 .321.023.465.14a.5.5 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>`;
 const spkSVG = '<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
@@ -24,7 +33,7 @@ function card(key) {
   const m = M()[key] || {}, name = titleOf(key), on = S.saved.includes(key);
   return `<article class="card" data-k="${esc(key)}"><div class="poster"><div class="fallback">${esc(name)}</div>
     <img src="${esc(window.posterPath(key))}" alt="${esc(name)}" width="300" height="450" loading="lazy" decoding="async" onload="this.classList.add('ld')" onerror="this.parentNode.classList.add('noimg');this.remove()">
-    <span class="pill">${esc(typeLabel(m.type))}</span><button class="heart ${on ? 'saved' : ''}" aria-label="Save to watchlist">${on ? '♥' : '♡'}</button><strong>${esc(name)}</strong></div>
+    <span class="pill">${esc(typeLabel(m.type))}</span><button class="heart ${on ? 'saved' : ''}" aria-label="Save to watchlist">${ic('heart')}</button><strong>${esc(name)}</strong></div>
     <div class="info"><span>${esc(m.year || '')}${m.phase ? ' · ' + esc(m.phase) : ''}</span><span class="gold">${m.rating ? '★ ' + esc(m.rating) : ''}</span></div></article>`;
 }
 function secRow(s) {
@@ -34,10 +43,10 @@ function secRow(s) {
 const sections = () => window.SECTIONS || [];
 const collections = () => sections().filter(s => s.titles.length && !s.auto && s.page !== 'Phases');
 function refreshSaved() {
-  $$('.card').forEach(c => { const on = S.saved.includes(c.dataset.k), h = $('.heart', c); h.classList.toggle('saved', on); h.textContent = on ? '♥' : '♡'; });
+  $$('.card').forEach(c => { const on = S.saved.includes(c.dataset.k), h = $('.heart', c); h.classList.toggle('saved', on); });
   const n = $('#wlcount'); n.textContent = S.saved.length; n.classList.toggle('on', S.saved.length > 0);
-  const b = $('#herosave'); if (b) b.textContent = S.saved.includes(b.dataset.save) ? '♥ SAVED' : '♡ SAVE';
-  const mb = $('#modalsave'); if (mb) mb.textContent = S.saved.includes(mb.dataset.save) ? '♥ SAVED' : '♡ SAVE';
+  const b = $('#herosave'); if (b) { const v = S.saved.includes(b.dataset.save); b.classList.toggle('saved', v); b.innerHTML = ic('heart') + (v ? 'SAVED' : 'SAVE'); }
+  const mb = $('#modalsave'); if (mb) { const v = S.saved.includes(mb.dataset.save); mb.classList.toggle('saved', v); mb.innerHTML = ic('heart') + (v ? 'SAVED' : 'SAVE'); }
   if (S.page === 'watchlist') renderWatchlist();
 }
 function toggleSave(key) {
@@ -49,13 +58,12 @@ function toggleSave(key) {
 /* ---------- hero ---------- */
 function renderHero(i) {
   if (!S.pool.length) return;
-  S.hero = (i + S.order.length) % S.order.length;
-  const key = S.pool[S.order[S.hero]], m = M()[key] || {}, tok = ++S.tok, on = S.saved.includes(key);
+  S.hero = ((i % S.pool.length) + S.pool.length) % S.pool.length;
+  const key = S.pool[S.hero], m = M()[key] || {}, tok = ++S.tok, on = S.saved.includes(key);
   $('#hero').innerHTML = `<div class="hero-art fb" id="heroart"><img alt="" fetchpriority="high" decoding="async" onload="this.classList.add('ld')"></div>
     <div class="hero-copy"><div class="eyebrow">● FEATURED ${esc(typeLabel(m.type).toUpperCase())}</div><h1>${esc(titleOf(key)).replace(': ', '<br>')}</h1>
     <div class="meta">${m.rating ? `<span class="gold">★ ${esc(m.rating)}</span>` : ''}<span>${esc(m.year || '')}</span><span>${esc(m.runtime || '')}</span><span>${esc(typeLabel(m.type))}</span>${m.phase ? `<span>${esc(m.phase)}</span>` : ''}</div>
-    <p>${esc(m.plot || '')}</p><button class="btn" data-open="${esc(key)}">▶ VIEW TITLE</button> <button class="btn ghost" id="herosave" data-save="${esc(key)}">${on ? '♥ SAVED' : '♡ SAVE'}</button></div>
-    <div class="hero-controls"><button data-hero="-1" aria-label="Previous">‹</button><div class="dots">${S.order.map((_, n) => `<button data-heroi="${n}" class="${n === S.hero ? 'on' : ''}" aria-label="Slide ${n + 1}"></button>`).join('')}</div><button data-hero="1" aria-label="Next">›</button></div>`;
+    <p>${esc(m.plot || '')}</p><button class="btn" data-open="${esc(key)}">▶ VIEW TITLE</button> <button class="btn ghost ${on ? 'saved' : ''}" id="herosave" data-save="${esc(key)}">${ic('heart')}${on ? 'SAVED' : 'SAVE'}</button></div>`;
   loadBackdrop(key, (src, isBd) => { if (tok !== S.tok) return; const a = $('#heroart'); if (!a) return; a.classList.toggle('fb', !isBd); $('img', a).src = src; });
 }
 
@@ -126,7 +134,7 @@ function openTitle(key, fromRoute) {
     <div class="meta">${m.rating ? `<span class="gold">★ ${esc(m.rating)}</span>` : ''}<span>${esc(m.year || '')}</span>${m.runtime ? `<span>${esc(m.runtime)}</span>` : ''}<span>${esc(typeLabel(m.type))}</span>${m.phase ? `<span>${esc(m.phase)}</span>` : ''}</div>
     ${(m.genres || []).length ? `<div class="tags">${m.genres.map(g => `<span>${esc(g)}</span>`).join('')}</div>` : ''}
     <p>${esc(m.plot || '')}</p><p class="credits">${m.director ? `<b>Director:</b> ${esc(m.director)}<br>` : ''}${m.cast ? `<b>Cast:</b> ${esc(m.cast)}` : ''}</p>
-    <div class="mact"><button class="btn ghost" id="modalsave" data-save="${esc(key)}">${on ? '♥ SAVED' : '♡ SAVE'}</button><button class="btn ghost" data-report="${esc(key)}">⚑ REPORT A PROBLEM</button></div></div></div>
+    <div class="mact"><button class="btn ghost ${on ? 'saved' : ''}" id="modalsave" data-save="${esc(key)}">${ic('heart')}${on ? 'SAVED' : 'SAVE'}</button><button class="btn ghost" data-report="${esc(key)}">${ic('report')}REPORT A PROBLEM</button></div></div></div>
     <div class="downloads"><h2>Download options</h2>${downloadsHTML(key)}</div>`;
   $('#modal').classList.add('open'); document.body.style.overflow = 'hidden';
   loadBackdrop(key, (src, isBd) => { const a = $('.m-art'); if (!a || S.modalKey !== key) return; a.classList.toggle('fb', !isBd); $('img', a).src = src; });
@@ -181,8 +189,6 @@ document.addEventListener('click', e => {
   if ((b = t.closest('[data-open]'))) return openTitle(b.dataset.open);
   if ((b = t.closest('[data-save]'))) return toggleSave(b.dataset.save);
   if ((b = t.closest('[data-report]'))) { const k = b.dataset.report; closeModal(true); go('report'); $('#r-title').value = k; fillOptions(); return; }
-  if ((b = t.closest('[data-hero]'))) { renderHero(S.hero + +b.dataset.hero); return; }
-  if ((b = t.closest('[data-heroi]'))) { renderHero(+b.dataset.heroi); return; }
   if ((b = t.closest('[data-filter]'))) { S.filter = b.dataset.filter; $$('.filter').forEach(x => x.classList.toggle('active', x === b)); renderBrowse(); }
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && S.modalKey) closeModal(); });
@@ -206,14 +212,13 @@ async function startApp() {
     try { await window.DATA_READY; } catch (e) { console.error(e); }
     S.saved = S.saved.filter(k => M()[k]); store.set('mv_watchlist', S.saved);
     S.pool = (window.HERO_POOL && window.HERO_POOL.length) ? window.HERO_POOL : (window.ALL_TITLES || []).slice(0, 10);
-    S.order = shuffle(S.pool.map((_, i) => i));
     $('#homerows').innerHTML = sections().filter(s => s.home && s.titles.length).map(secRow).join('');
-    renderHero(Math.floor(Math.random() * S.order.length));
+    renderHero(Math.floor(Math.random() * S.pool.length));
     refreshSaved();
     $('#btn-search').onclick = () => { go('browse'); setTimeout(() => $('#query').focus(), 50); };
     let t; $('#query').addEventListener('input', () => { clearTimeout(t); t = setTimeout(renderBrowse, 150); });
     $('#btn-find').onclick = renderBrowse;
-    setInterval(() => { if (S.page === 'home' && !S.modalKey && !document.hidden) renderHero(S.hero + 1); }, 6500);
+    setInterval(() => { if (S.page === 'home' && !S.modalKey && !document.hidden && S.pool.length > 1) { let j; do { j = Math.floor(Math.random() * S.pool.length); } while (j === S.hero); renderHero(j); } }, 8000);
     route();
     if (/[?&]check/.test(location.search)) showDataStatus();
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
