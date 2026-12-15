@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════
 //  MarvelVault — data.js
-//  Reads everything from YOUR GOOGLE SHEET.
+//  Reads everything GOOGLE SHEET.
 // ═══════════════════════════════════════════════════════
 
 /* ▼▼▼  PASTE YOUR GOOGLE SHEET LINK BETWEEN THE QUOTES  ▼▼▼ */
@@ -28,16 +28,29 @@ var SHEET_LINK = "https://docs.google.com/spreadsheets/d/1s0mSZsvLvDHRTmc97cC_uQ
   }
   window.tg = tg;
 
-  /* poster / backdrop file names (same rule as always) */
-  window.posterPath = function (title) {
-    var s = String(title)
-      .replace(/\.\.\./g, '').replace(/\*/g, '')
-      .replace(/\s*\(\d{4}\)$/, '')
+  /* poster / backdrop file names.
+     Normally the year is dropped:   "Iron Man (2008)"         → posters/iron-man.png
+     BUT if two titles would get the SAME file name (e.g. Fantastic Four 2005 and 2015),
+     the year is kept for those titles so each one gets its own file:
+                                     "Fantastic Four (2005)"  → posters/fantastic-four-2005.png
+                                     "Fantastic Four (2015)"  → posters/fantastic-four-2015.png
+     Titles that are NOT duplicated keep their old file names, so nothing existing needs renaming. */
+  var DUPE_SLUGS = {};   /* filled in by build(): file names shared by 2+ titles */
+
+  function slugParts(title) {
+    var s = String(title).replace(/\.\.\./g, '').replace(/\*/g, '');
+    var y = s.match(/\s*\((\d{4})\)$/);
+    s = s.replace(/\s*\(\d{4}\)$/, '')
       .replace(/\bseason\s+(\d+)\b/gi, 'season-$1')
       .replace(/\bS0*(\d+)\b/g, 's$1')
       .replace(/[^a-zA-Z0-9\s]/g, ' ')
       .replace(/\s+/g, '-').replace(/-+/g, '-').replace(/^-+|-+$/g, '')
       .toLowerCase();
+    return { base: s, year: y ? y[1] : '' };
+  }
+  window.posterPath = function (title) {
+    var p = slugParts(title), s = p.base;
+    if (p.year && DUPE_SLUGS[s]) s += '-' + p.year;
     return 'posters/' + s + '.png';
   };
   window.backdropPath = function (title) {
@@ -122,6 +135,20 @@ var SHEET_LINK = "https://docs.google.com/spreadsheets/d/1s0mSZsvLvDHRTmc97cC_uQ
       };
       lc[key.toLowerCase()] = key;
       order.push(key);
+    });
+
+    /* find titles that would share a poster file name (same name, different year) */
+    var seenSlug = {}, seenPath = {};
+    DUPE_SLUGS = {};
+    order.forEach(function (k) {
+      var b = slugParts(k).base;
+      if (seenSlug[b]) DUPE_SLUGS[b] = true;
+      seenSlug[b] = true;
+    });
+    order.forEach(function (k) {
+      var p = window.posterPath(k);
+      if (seenPath[p]) warn.push('"' + k + '" and "' + seenPath[p] + '" would use the same poster file (' + p + '). Give each one a different Year in the Titles tab.');
+      else seenPath[p] = k;
     });
 
     (raw.links || []).forEach(function (r) {
