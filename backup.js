@@ -161,7 +161,7 @@ window.BACKUP_DATA = {
 "plot": "A group of intergalactic criminals must pull together to stop a fanatical warrior with plans to purge the universe, forming an unlikely team of heroes.",
 "cast": "Chris Pratt, Vin Diesel, Bradley Cooper, Zoe Saldana, Dave Bautista",
 "director": "James Gunn",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Avengers: Age of Ultron",
@@ -209,7 +209,7 @@ window.BACKUP_DATA = {
 "plot": "Political pressure mounts to install a governing body to oversee the Avengers, fracturing the team into two opposing factions led by Steve Rogers and Tony Stark.",
 "cast": "Chris Evans, Robert Downey Jr., Scarlett Johansson, Sebastian Stan",
 "director": "Russo Brothers",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Doctor Strange",
@@ -273,7 +273,7 @@ window.BACKUP_DATA = {
 "plot": "Imprisoned on the planet Sakaar, Thor must race against time to return to Asgard and stop Ragnarök — the destruction of his home world — at the hands of the goddess Hela.",
 "cast": "Chris Hemsworth, Tom Hiddleston, Cate Blanchett, Tessa Thompson, Jeff Goldblum",
 "director": "Taika Waititi",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Black Panther",
@@ -289,7 +289,7 @@ window.BACKUP_DATA = {
 "plot": "T'Challa, King of Wakanda, rises to the throne in the isolated, technologically advanced African nation, but his claim is challenged by a vengeful outsider who threatens to drag the country into a war.",
 "cast": "Chadwick Boseman, Michael B. Jordan, Lupita Nyong'o, Angela Bassett",
 "director": "Ryan Coogler",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Avengers: Infinity War",
@@ -305,7 +305,7 @@ window.BACKUP_DATA = {
 "plot": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his devastating plan to wipe out half of all life in the universe succeeds.",
 "cast": "Robert Downey Jr., Chris Evans, Josh Brolin, Chris Hemsworth, Scarlett Johansson",
 "director": "Russo Brothers",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Ant-Man and the Wasp",
@@ -353,7 +353,7 @@ window.BACKUP_DATA = {
 "plot": "After the devastating events of Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more to reverse Thanos' actions and restore balance.",
 "cast": "Robert Downey Jr., Chris Evans, Mark Ruffalo, Chris Hemsworth, Josh Brolin",
 "director": "Russo Brothers",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Spider-Man: Far From Home",
@@ -513,7 +513,7 @@ window.BACKUP_DATA = {
 "plot": "With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear, forcing Peter to discover what it truly means to be Spider-Man.",
 "cast": "Tom Holland, Zendaya, Benedict Cumberbatch, Jamie Foxx, Willem Dafoe",
 "director": "Jon Watts",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Moon Knight",
@@ -545,7 +545,7 @@ window.BACKUP_DATA = {
 "plot": "Doctor Strange teams with a mysterious Avenger to face a powerful adversary bent on making the Multiverse a truly strange place. A wild, terrifying journey through alternate realities begins.",
 "cast": "Benedict Cumberbatch, Elizabeth Olsen, Rachel McAdams, Chiwetel Ejiofor",
 "director": "Sam Raimi",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Ms. Marvel",
@@ -737,7 +737,7 @@ window.BACKUP_DATA = {
 "plot": "Loki struggles with time-slipping and must work with Mobius to safeguard the Time Variance Authority from a powerful threat that could unravel the fabric of time itself.",
 "cast": "Tom Hiddleston, Sophia Di Martino, Owen Wilson, Ke Huy Quan",
 "director": "Justin Benson & Aaron Moorhead",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "The Marvels",
@@ -801,7 +801,7 @@ window.BACKUP_DATA = {
 "plot": "Deadpool and Wolverine's complex relationship comes to define an unlikely pair's greatest adventure together as they face dangerous obstacles across the multiverse.",
 "cast": "Ryan Reynolds, Hugh Jackman, Emma Corrin, Jennifer Garner",
 "director": "Shawn Levy",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Agatha All Along",
@@ -836,6 +836,22 @@ window.BACKUP_DATA = {
 "banner": ""
 },
 {
+"title": "Your Friendly Neighborhood Spider-Man",
+"year": "2025",
+"type": "Animated Series",
+"section 1": "Phase 5 — New Heroes",
+"section 2": "Spider-Man — Every Era",
+"section 3": "",
+"tag": "Phase 5",
+"runtime": "10 Episodes",
+"rating": "7.5",
+"genres": "Animation, Action, Adventure",
+"plot": "In an alternate take on the MCU, teenager Peter Parker gains spider powers and learns what it takes to become a hero, with Norman Osborn as his mentor while new allies and enemies emerge around him.",
+"cast": "Hudson Thames, Colman Domingo, Kari Wahlgren, Grace Song, Eugene Byrd, Zeno Robinson, Hugh Dancy, Charlie Cox",
+"director": "Melchior Zwyer",
+"banner": ""
+},
+{
 "title": "Captain America: Brave New World",
 "year": "2025",
 "type": "Movie",
@@ -865,7 +881,7 @@ window.BACKUP_DATA = {
 "plot": "Matt Murdock, a blind lawyer with extraordinary abilities, fights for justice in Hell's Kitchen both as an attorney and as the vigilante Daredevil, facing Wilson Fisk who has become mayor of New York.",
 "cast": "Charlie Cox, Vincent D'Onofrio, Jon Bernthal, Margarita Levieva",
 "director": "Dario Scardapane",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Thunderbolts*",
@@ -904,7 +920,7 @@ window.BACKUP_DATA = {
 "year": "2025",
 "type": "Movie",
 "section 1": "Phase 6 — The Multiverse War",
-"section 2": "",
+"section 2": "Fantastic Four Movies",
 "section 3": "",
 "tag": "Phase 6",
 "runtime": "2h 10m",
@@ -955,7 +971,7 @@ window.BACKUP_DATA = {
 "section 2": "",
 "section 3": "",
 "tag": "Phase 6",
-"runtime": "6 Episodes",
+"runtime": "8 Episodes",
 "rating": "7.0",
 "genres": "Action, Comedy, Drama",
 "plot": "Simon Williams, a former villain turned reluctant hero, tries to make it as an actor in Hollywood while navigating his new life as Wonder Man and the complicated legacy of his past.",
@@ -982,7 +998,7 @@ window.BACKUP_DATA = {
 {
 "title": "The Punisher: One Last Kill",
 "year": "2026",
-"type": "Movie",
+"type": "Special Presentation",
 "section 1": "Phase 6 — The Multiverse War",
 "section 2": "",
 "section 3": "",
@@ -1121,7 +1137,7 @@ window.BACKUP_DATA = {
 "plot": "The X-Men send Wolverine to the past in a desperate effort to change history and prevent an event that results in doom for both humans and mutants — stopping the creation of the Sentinels.",
 "cast": "Hugh Jackman, James McAvoy, Michael Fassbender, Jennifer Lawrence, Patrick Stewart",
 "director": "Bryan Singer",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "X-Men: Apocalypse",
@@ -1153,7 +1169,7 @@ window.BACKUP_DATA = {
 "plot": "In the near future, a weary Logan cares for an ailing Professor X while hiding out. His attempts to disappear are upended when he meets a young mutant girl being hunted by dark forces.",
 "cast": "Hugh Jackman, Patrick Stewart, Dafne Keen, Boyd Holbrook",
 "director": "James Mangold",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Dark Phoenix",
@@ -1249,7 +1265,7 @@ window.BACKUP_DATA = {
 "plot": "Peter Parker is beset with troubles in his failing personal life as he battles a brilliant scientist named Otto Octavius, who has transformed into the mechanical menace Doctor Octopus.",
 "cast": "Tobey Maguire, Kirsten Dunst, Alfred Molina, James Franco",
 "director": "Sam Raimi",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Spider-Man 3",
@@ -1281,7 +1297,7 @@ window.BACKUP_DATA = {
 "plot": "After Peter Parker is bitten by a genetically altered spider, he gains newfound powers and ventures out to solve the mystery of his parents' disappearance, leading him to Oscorp and the monstrous Lizard.",
 "cast": "Andrew Garfield, Emma Stone, Rhys Ifans, Denis Leary",
 "director": "Marc Webb",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "The Amazing Spider-Man 2",
@@ -1329,7 +1345,7 @@ window.BACKUP_DATA = {
 "plot": "Miles Morales catapults across the multiverse, joining Gwen Stacy and a new team of Spider-People to face a threat unlike anything they've encountered — one that puts everything he's known into question.",
 "cast": "Shameik Moore, Hailee Steinfeld, Brian Tyree Henry, Oscar Isaac",
 "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
-"banner": "Yes"
+"banner": ""
 },
 {
 "title": "Daredevil season 1",
@@ -1559,7 +1575,7 @@ window.BACKUP_DATA = {
 "title": "Avengers Endgame: Encore",
 "year": "2026",
 "type": "Movie",
-"section 1": "Phase 3 — Infinity Saga",
+"section 1": "Phase 6 — The Multiverse War",
 "section 2": "",
 "section 3": "",
 "tag": "Phase 3",
@@ -1570,6 +1586,86 @@ window.BACKUP_DATA = {
 "cast": "Robert Downey Jr., Chris Evans, Mark Ruffalo, Chris Hemsworth, Josh Brolin",
 "director": "Russo Brothers",
 "banner": ""
+},
+{
+"title": "Fantastic Four",
+"year": "2005",
+"type": "Movie",
+"section 1": "Fantastic Four Movies",
+"section 2": "",
+"section 3": "",
+"tag": "",
+"runtime": "1h 46m",
+"rating": "5.7",
+"genres": "Action, Adventure, Sci-Fi",
+"plot": "Four people are exposed to a cosmic storm in space and gain strange powers. They must learn to work together as a team to stop Victor Von Doom, who was changed by the same storm.",
+"cast": "Ioan Gruffudd, Jessica Alba, Chris Evans, Michael Chiklis, Julian McMahon",
+"director": "Tim Story",
+"banner": ""
+},
+{
+"title": "Fantastic Four: Rise of the Silver Surfer",
+"year": "2007",
+"type": "Movie",
+"section 1": "Fantastic Four Movies",
+"section 2": "",
+"section 3": "",
+"tag": "",
+"runtime": "1h 32m",
+"rating": "5.6",
+"genres": "Action, Adventure, Sci-Fi",
+"plot": "As Reed and Sue prepare to marry, a mysterious Silver Surfer arrives on Earth ahead of the planet-devouring Galactus. The team must stop him, and Doom returns with plans of his own.",
+"cast": "Ioan Gruffudd, Jessica Alba, Chris Evans, Michael Chiklis, Julian McMahon, Doug Jones, Laurence Fishburne (voice)",
+"director": "",
+"banner": ""
+},
+{
+"title": "Fantastic Four",
+"year": "2015",
+"type": "Movie",
+"section 1": "Fantastic Four Movies",
+"section 2": "",
+"section 3": "",
+"tag": "",
+"runtime": "1h 40m",
+"rating": "4.3",
+"genres": "Action, Adventure, Sci-Fi",
+"plot": "Four young people are teleported to a dangerous alternate dimension, and the experience transforms their bodies. They must harness their new powers to save Earth from a former friend turned enemy.",
+"cast": "Miles Teller, Kate Mara, Michael B. Jordan, Jamie Bell, Toby Kebbell",
+"director": "Josh Trank",
+"banner": ""
+},
+{
+"title": "Avengers: Doomsday",
+"year": "2026",
+"type": "Movie",
+"section 1": "Phase 6 — The Multiverse War",
+"section 2": "",
+"section 3": "",
+"tag": "Phase 6",
+"runtime": "2h 30m",
+"rating": "6.6",
+"genres": "Action, Adventure, Sci-Fi",
+"plot": "Heroes from three worlds are thrown together and must join forces against a catastrophe that threatens everything they know.",
+"cast": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, plus Florence Pugh, Simu Liu, Tom Hiddleston, Patrick Stewart",
+"director": "Anthony Russo, Joe Russo",
+"banner": "Yes"
+},
+{
+"title": "Marvel Recap",
+"year": "2026",
+"type": "Animated Series",
+"section 1": "Phase 6 — The Multiverse War",
+"section 2": "",
+"section 3": "",
+"tag": "Non-MCU",
+"runtime": "4 Episodes",
+"rating": "N/A",
+"genres": "Documentary, Animation, Short",
+"plot": "A character- and story-focused explainer diving into the comic book origins, powers, and key storylines of major Avengers: Doomsday players, including Doctor Doom, Professor X & Magneto, Gambit, and Sentry.",
+"cast": "A. J. LoCascio (Narrator)",
+"director": "Nikhil Potdar",
+"banner": ""
 }
 ],
 "links": [
@@ -1577,985 +1673,1831 @@ window.BACKUP_DATA = {
 "post": "Iron Man (2008)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNT0xMg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzc5NT0zODA0"
 },
 {
 "post": "The Incredible Hulk (2008)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjM9Mjc"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzgyMT0zODMw"
 },
 {
 "post": "Iron Man 2 (2010)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDI9NDY"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzg1ND0zODYz"
 },
 {
 "post": "Thor (2011)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDc9NTE"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzg5NT0zOTA0"
 },
 {
 "post": "Captain America: The First Avenger (2011)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTI9NjE"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzk0OD0zOTU3"
 },
 {
 "post": "The Avengers (2012)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjI9Njc"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzk5NT00MDA0"
 },
 {
 "post": "Iron Man 3 (2013)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjk9NzY"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDA0Mz00MDUy"
 },
 {
 "post": "Thor: The Dark World (2013)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg9ODM"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDA5NT00MTA0"
 },
 {
 "post": "Captain America: The Winter Soldier (2014)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQ9OTE"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDEzNT00MTQ0"
 },
 {
 "post": "Guardians of the Galaxy (2014)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTM9OTg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDE4MD00MTg5"
 },
 {
 "post": "Avengers: Age of Ultron (2015)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTk9MTA4"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDIzNT00MjQ0"
 },
 {
 "post": "Ant-Man (2015)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA5PTExNA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDI4Mj00Mjkx"
 },
 {
 "post": "Captain America: Civil War (2016)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTE1PTEyMg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDMyND00MzMz"
 },
 {
 "post": "Doctor Strange (2016)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTIzPTEyOQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDM4OD00Mzk3"
 },
 {
 "post": "Guardians of the Galaxy 2 (2017)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTMwPTEzNA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDQ0Nj00NDU1"
 },
 {
 "post": "Spider-Man: Homecoming (2017)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTM1PTEzOQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDYyOT00NjM4"
 },
 {
 "post": "Thor: Ragnarok (2017)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTQwPTE0NA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDY4Nj00Njk1"
 },
 {
 "post": "Black Panther (2018)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTQ1PTE0OQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDc1MT00NzYw"
 },
 {
 "post": "Avengers: Infinity War (2018)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTUwPTE1OQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDgwMz00ODEy"
 },
 {
 "post": "Ant-Man and the Wasp (2018)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTYwPTE2NQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDkxOT00OTI4"
 },
 {
 "post": "Captain Marvel (2019)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTY2PTE3MQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDk4Mz00OTky"
 },
 {
 "post": "Avengers: Endgame (2019)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTcyPTE3Nw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTA0Mj01MDUx"
 },
 {
 "post": "Spider-Man: Far From Home (2019)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTc4PTE4Mw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTExMz01MTIy"
 },
 {
 "post": "WandaVision (2021)",
-"button label": "720p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjA3PTIxNQ"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODA5Nj04MTA0"
 },
 {
 "post": "WandaVision (2021)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTg3PTE5NQ"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODExMD04MTE4"
 },
 {
 "post": "WandaVision (2021)",
-"button label": "1080p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjE3PTIyNQ"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODEyND04MTMy"
 },
 {
 "post": "WandaVision (2021)",
-"button label": "1080p 10bit",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODEzOD04MTQ2"
+},
+{
+"post": "WandaVision (2021)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODE1Mj04MTYw"
+},
+{
+"post": "WandaVision (2021)",
+"button label": "2160p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODE2Nj04MTc0"
+},
+{
+"post": "WandaVision (2021)",
+"button label": "Combined Files",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTk3PTIwNQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjI4Nj02Mjkw"
 },
 {
 "post": "Falcon and the Winter Soldier (2021)",
 "button label": "Episode 1",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjI4PTIzMw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTQ1OD01NDY3"
 },
 {
 "post": "Falcon and the Winter Soldier (2021)",
 "button label": "Episode 2",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjM0PTIzOQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTQ3ND01NDgz"
 },
 {
 "post": "Falcon and the Winter Soldier (2021)",
 "button label": "Episode 3",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjQwPTI0Ng"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTQ5MD01NDk5"
 },
 {
 "post": "Falcon and the Winter Soldier (2021)",
 "button label": "Episode 4",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjQ3PTI1Mw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTUwNj01NTE1"
 },
 {
 "post": "Falcon and the Winter Soldier (2021)",
 "button label": "Episode 5",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjU0PTI2MA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTUyMz01NTMy"
 },
 {
 "post": "Falcon and the Winter Soldier (2021)",
 "button label": "Episode 6",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjYxPTI2Nw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTUzOT01NTQ4"
+},
+{
+"post": "Falcon and the Winter Soldier (2021)",
+"button label": "Combined Files",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjMwNT02MzA5"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTYxMD01NjE4"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "480p x264",
+"audio": "Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTYxOT01NjI3"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTYyOD01NjM2"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "720p x264",
+"audio": "Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTYzNz01NjQ1"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "720p x264",
+"audio": "Tamil",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTY0Nj01NjU0"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "720p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTY1NT01NjYz"
 },
 {
 "post": "Loki season 1 (2021)",
 "button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjcwPTI3Ng"
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTY2ND01Njcy"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "720p 10bit",
+"audio": "Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTY3Mz01Njgx"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "720p 10bit",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTY4Mj01Njkw"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTY5MT01Njk5"
 },
 {
 "post": "Loki season 1 (2021)",
 "button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjc3PTI4Mw"
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTcwMD01NzA4"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "1080p 10bit",
+"audio": "Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTcxNz01NzI1"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "1080p 10bit",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTcyNj01NzM0"
 },
 {
 "post": "Loki season 1 (2021)",
 "button label": "2160p 10bit",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTczNT01NzQz"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "2160p 10bit",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTc0ND01NzUy"
+},
+{
+"post": "Loki season 1 (2021)",
+"button label": "Combined Files",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjg0PTI5MQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjMxMT02MzE4"
 },
 {
 "post": "Black Widow (2021)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjk0PTMwMA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTc1NT01NzY0"
 },
 {
 "post": "What If...? S01 (2021)",
-"button label": "Episode 1",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzAzPTMwOA"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTg0Nj01ODU0"
 },
 {
 "post": "What If...? S01 (2021)",
-"button label": "Episode 2",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzA5PTMxMw"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTg3ND01ODgy"
 },
 {
 "post": "What If...? S01 (2021)",
-"button label": "Episode 3",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzE0PTMxOA"
+"button label": "720p 10bit",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTg2MD01ODY4"
 },
 {
 "post": "What If...? S01 (2021)",
-"button label": "Episode 4",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzE5PTMyMw"
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTkwMj01OTEw"
 },
 {
 "post": "What If...? S01 (2021)",
-"button label": "Episode 5",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzI0PTMyOA"
+"button label": "1080p 10bit",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTg4OD01ODk2"
 },
 {
 "post": "What If...? S01 (2021)",
-"button label": "Episode 6",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzI5PTMzMw"
+"button label": "2160p 10bit",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTkxNj01OTI0"
 },
 {
 "post": "What If...? S01 (2021)",
-"button label": "Episode 7",
+"button label": "Combined Files",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzM0PTMzOA"
-},
-{
-"post": "What If...? S01 (2021)",
-"button label": "Episode 8",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzM5PTM0Mw"
-},
-{
-"post": "What If...? S01 (2021)",
-"button label": "Episode 9",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzQ0PTM1Mg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjMyNT02MzMw"
 },
 {
 "post": "Shang-Chi and the Legend of the Ten Rings (2021)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzU1PTM2MQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTkzMj01OTQx"
 },
 {
 "post": "Eternals (2021)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzYyPTM2OQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjA2Mz02MDcy"
 },
 {
 "post": "Hawkeye (2021)",
-"button label": "720p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDAxPTQwOA"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjE2Mj02MTcx"
 },
 {
 "post": "Hawkeye (2021)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzg1PTM5MQ"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjE3Mj02MTgx"
 },
 {
 "post": "Hawkeye (2021)",
-"button label": "1080p 10bit",
+"button label": "720p x264",
+"audio": "Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjE4Mj02MTkx"
+},
+{
+"post": "Hawkeye (2021)",
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjE5Mj02MjAx"
+},
+{
+"post": "Hawkeye (2021)",
+"button label": "720p x265",
+"audio": "Malayalam, Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjIwMj02MjEx"
+},
+{
+"post": "Hawkeye (2021)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjIxMj02MjIx"
+},
+{
+"post": "Hawkeye (2021)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjIyMj02MjMx"
+},
+{
+"post": "Hawkeye (2021)",
+"button label": "1080p x265",
+"audio": "Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjIzMz02MjQy"
+},
+{
+"post": "Hawkeye (2021)",
+"button label": "1080p x265",
+"audio": "Malayalam, Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjI0Mz02MjUy"
+},
+{
+"post": "Hawkeye (2021)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjI1Mz02MjYy"
+},
+{
+"post": "Hawkeye (2021)",
+"button label": "Combined Files",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzkyPTM5OA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjMzNj02MzQz"
 },
 {
 "post": "Spider-Man: No Way Home (2021)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDExPTQxOQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjM1OT02MzY4"
 },
 {
 "post": "Moon Knight (2022)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDIxPTQyNw"
+"button label": "480p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjUxNj02NTI0"
 },
 {
 "post": "Moon Knight (2022)",
-"button label": "1080p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDI4PTQzNA"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjUyNT02NTMz"
 },
 {
 "post": "Moon Knight (2022)",
-"button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDM1PTQ0MQ"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjU3OT02NTg3"
 },
 {
 "post": "Moon Knight (2022)",
-"button label": "2160p",
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjUzND02NTQy"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjU4OD02NTk2"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "720p x265",
+"audio": "English, Tamil",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjYyND02NjMy"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "720p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjY2MD02NjY4"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjU0Mz02NTUx"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjU5Nz02NjA1"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "720p x264",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjY2OT02Njc3"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjU1Mj02NTYw"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjYwNj02NjE0"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x265",
+"audio": "English, Tamil",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjYzMz02NjQx"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x265",
+"audio": "English, Tamil, Telugu, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjY1MT02NjU5"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjY3OD02Njg2"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjU2MT02NTY5"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjYxNT02NjIz"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x264",
+"audio": "English, Tamil",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjY0Mj02NjUw"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "1080p x264",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjY5Nj02NzA0"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjU3MD02NTc4"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "2160p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjY4Nz02Njk1"
+},
+{
+"post": "Moon Knight (2022)",
+"button label": "Combined Files",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDQyPTQ1MA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjcxMD02NzE2"
 },
 {
 "post": "Doctor Strange in the Multiverse of Madness (2022)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDUzPTQ2MQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjc5Mz02ODAy"
 },
 {
 "post": "Ms. Marvel (2022)",
-"button label": "480p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDYzPTQ2OQ"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjg1MD02ODU4"
 },
 {
 "post": "Ms. Marvel (2022)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDcwPTQ3Ng"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjkwND02OTEy"
 },
 {
 "post": "Ms. Marvel (2022)",
-"button label": "1080p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDc3PTQ4Mw"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjg1OT02ODY3"
 },
 {
 "post": "Ms. Marvel (2022)",
-"button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDg0PTQ5MA"
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjkxMz02OTIx"
 },
 {
 "post": "Ms. Marvel (2022)",
-"button label": "2160p 10bit",
+"button label": "720p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjk1OD02OTY2"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjg2OD02ODc2"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjkyMj02OTMw"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjg3Nz02ODg1"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjkzMT02OTM5"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "1080p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjk2Nz02OTc1"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjg4Nj02ODk0"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjk0MD02OTQ4"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "1080p x264",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjk3Nj02OTg0"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjg5NT02OTAz"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "2160p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjk0OT02OTU3"
+},
+{
+"post": "Ms. Marvel (2022)",
+"button label": "Combined Files",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDkxPTQ5OQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjk4NT02OTky"
 },
 {
 "post": "Thor: Love and Thunder (2022)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTAzPTUxMg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzAwNj03MDE1"
 },
 {
 "post": "I Am Groot (2022)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTE0PTUxOQ"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzEwND03MTEx"
 },
 {
 "post": "I Am Groot (2022)",
-"button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTIwPTUyNQ"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzExMj03MTE5"
 },
 {
 "post": "I Am Groot (2022)",
-"button label": "S01 Combined",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzEyMD03MTI3"
+},
+{
+"post": "I Am Groot (2022)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzEyOD03MTM1"
+},
+{
+"post": "I Am Groot (2022)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzEzNj03MTQz"
+},
+{
+"post": "I Am Groot (2022)",
+"button label": "Combined Files",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTI2PTUyOQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzE0ND03MTUw"
 },
 {
 "post": "She-Hulk (2022)",
-"button label": "720p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTMyPTU0MQ"
+"button label": "480p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzE2ND03MTcy"
 },
 {
 "post": "She-Hulk (2022)",
-"button label": "1080p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTQyPTU1MQ"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzE3OD03MTg2"
 },
 {
 "post": "She-Hulk (2022)",
-"button label": "2160p",
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzI2ND03Mjcy"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzE5Mj03MjAw"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzI3OD03Mjg2"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "720p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzMyMD03MzI4"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzIwNz03MjE1"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzI5Mj03MzAw"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "720p x264",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzMzND03MzQy"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzIyMT03MjI5"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "1080p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzM0OD03MzU2"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzIzNT03MjQz"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzMwNj03MzE0"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzI1MD03MjU4"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "2160p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzM2Mj03Mzcw"
+},
+{
+"post": "She-Hulk (2022)",
+"button label": "Combined Files",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTUyPTU2MQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzM3Nj03Mzgw"
 },
 {
 "post": "Werewolf By Night (2022)",
-"button label": "Download",
+"button label": "Black & White Version",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FOOL4146994638243"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzM5Nj03NDA1"
+},
+{
+"post": "Werewolf By Night (2022)",
+"button label": "Coloured Version",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzQxMT03NDIw"
 },
 {
 "post": "Black Panther: Wakanda Forever (2022)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTg3PTU5Mw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzQ0NT03NDU0"
 },
 {
 "post": "Guardians of the Galaxy Christmas Special (2022)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTk0PTU5OQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzUxMz03NTIy"
 },
 {
 "post": "Ant-Man and the Wasp: Quantumania (2023)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjAwPTYwNQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzU0MD03NTQ5"
 },
 {
 "post": "Guardians of the Galaxy 3 (2023)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjEzPTYyMg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzYwMT03NjEw"
 },
 {
 "post": "Secret Invasion (2023)",
-"button label": "480p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjI0PTYzMQ"
+"button label": "360p x264",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzc5Nj03ODA0"
 },
 {
 "post": "Secret Invasion (2023)",
-"button label": "720p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjMyPTYzOQ"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzY4OD03Njk2"
 },
 {
 "post": "Secret Invasion (2023)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjQwPTY0Nw"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzc0Mj03NzUw"
 },
 {
 "post": "Secret Invasion (2023)",
-"button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjQ4PTY1NQ"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzY5Nz03NzA1"
 },
 {
 "post": "Secret Invasion (2023)",
-"button label": "S01 Combined",
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzc1MT03NzU5"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "720p x265",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzgwNT03ODEz"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzcwNj03NzE0"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzc2MD03NzY4"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "720p x264",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzgxND03ODIy"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzcxNT03NzIz"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzc2OT03Nzc3"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzcyND03NzMy"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzc3OD03Nzg2"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "1080p x264",
+"audio": "English, Tamil, Telugu, Hindi, Malayalam",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzgyMz03ODMx"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzczMz03NzQx"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "2160p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzc4Nz03Nzk1"
+},
+{
+"post": "Secret Invasion (2023)",
+"button label": "COMBINED FILES",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjU2PTY2MA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzgzMj03ODQw"
 },
 {
 "post": "I Am Groot S02 (2023)",
-"button label": "720p",
+"button label": "480p x264",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjYzPTY2OA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg1MT03ODU4"
 },
 {
 "post": "I Am Groot S02 (2023)",
-"button label": "1080p",
+"button label": "720p x265",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjY5PTY3NA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg1OT03ODY2"
 },
 {
 "post": "I Am Groot S02 (2023)",
-"button label": "S02 Combined",
+"button label": "720p x264",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjc1PTY3OA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg2Nz03ODc0"
+},
+{
+"post": "I Am Groot S02 (2023)",
+"button label": "1080p x265",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg3NT03ODgy"
+},
+{
+"post": "I Am Groot S02 (2023)",
+"button label": "1080p x264",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg4Mz03ODkw"
+},
+{
+"post": "I Am Groot S02 (2023)",
+"button label": "2160p x265",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg5MT03ODk4"
+},
+{
+"post": "I Am Groot S02 (2023)",
+"button label": "COMBINED FILES ",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg5OT03OTA4"
 },
 {
 "post": "Loki season 2 (2023)",
-"button label": "Episode 1",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjgxPTY4Ng"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzkxNT03OTIz"
 },
 {
 "post": "Loki season 2 (2023)",
-"button label": "Episode 2",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjg3PTY5Mg"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzk2OT03OTc3"
 },
 {
 "post": "Loki season 2 (2023)",
-"button label": "Episode 3",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjkzPTY5OA"
+"button label": "480p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODAzMj04MDQw"
 },
 {
 "post": "Loki season 2 (2023)",
-"button label": "Episode 4",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjk5PTcwNA"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzkyND03OTMy"
 },
 {
 "post": "Loki season 2 (2023)",
-"button label": "Episode 5",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzA1PTcxMA"
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzk3OD03OTg2"
 },
 {
 "post": "Loki season 2 (2023)",
-"button label": "Episode 6",
+"button label": "720p x265",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODA0MT04MDQ5"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzkzMz03OTQx"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzk4Nz03OTk1"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "720p x264",
+"audio": "Tamil",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODAyMz04MDMx"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "720p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODA1MD04MDU4"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzk0Mj03OTUw"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzk5Nj04MDA0"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "1080p x265",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODA1OT04MDY3"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzk1MT03OTU5"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODAwNT04MDEz"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "1080p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODA2OD04MDc2"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzk2MD03OTY4"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "2160p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODAxND04MDIy"
+},
+{
+"post": "Loki season 2 (2023)",
+"button label": "COMBINED FILES ",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzExPTcxNg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODA3Nz04MDgy"
 },
 {
 "post": "The Marvels (2023)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzE5PTcyNg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODE4Mj04MTkx"
 },
 {
 "post": "What If...? season 2 (2023)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzI5PTczOA"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODI0OT04MjU3"
 },
 {
 "post": "What If...? season 2 (2023)",
-"button label": "1080p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzM5PTc0OA"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODI2Mz04Mjcx"
 },
 {
 "post": "What If...? season 2 (2023)",
-"button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzQ5PTc1OA"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODI3Nz04Mjg1"
 },
 {
 "post": "What If...? season 2 (2023)",
-"button label": "2160p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzU5PTc2OA"
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODI5MT04Mjk5"
 },
 {
 "post": "What If...? season 2 (2023)",
-"button label": "S01 Combined",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODMwNT04MzEz"
+},
+{
+"post": "What If...? season 2 (2023)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODMxOT04MzI3"
+},
+{
+"post": "What If...? season 2 (2023)",
+"button label": "COMBINED FILES",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzY5PTc3Mg"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODMzMz04MzM4"
 },
 {
 "post": "Echo (2024)",
-"button label": "480p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzc2PTc4Mw"
+"button label": "360p",
+"audio": "Tamil, Telugu",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQzNT04NDQy"
 },
 {
 "post": "Echo (2024)",
-"button label": "720p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNzg1PTc5Mg"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODM1NT04MzYy"
 },
 {
 "post": "Echo (2024)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODAwPTgwNw"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODM5NT04NDAy"
 },
 {
 "post": "Echo (2024)",
-"button label": "1080p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODA4PTgxNQ"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODM2Mz04Mzcw"
 },
 {
 "post": "Echo (2024)",
-"button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODE2PTgyMw"
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQwMz04NDEw"
 },
 {
 "post": "Echo (2024)",
-"button label": "S01 Combined",
+"button label": "720p x264",
+"audio": "English",
+"link": ""
+},
+{
+"post": "Echo (2024)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQxMT04NDE4"
+},
+{
+"post": "Echo (2024)",
+"button label": "720p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQ0Mz04NDUw"
+},
+{
+"post": "Echo (2024)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODM3OT04Mzg2"
+},
+{
+"post": "Echo (2024)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQxOT04NDI2"
+},
+{
+"post": "Echo (2024)",
+"button label": "1080p x265",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQ1MT04NDU4"
+},
+{
+"post": "Echo (2024)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODM4Nz04Mzk0"
+},
+{
+"post": "Echo (2024)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQyNz04NDM0"
+},
+{
+"post": "Echo (2024)",
+"button label": "1080p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQ1OT04NDY2"
+},
+{
+"post": "Echo (2024)",
+"button label": "COMBINED FILES ",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODI0PTgyOA"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQ2OT04NDc1"
 },
 {
 "post": "Deadpool & Wolverine (2024)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAwMD0xMDA5"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODQ4Nz04NDk2"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 1",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODUwPTg1NQ"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODU4MT04NTg5"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 2",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODU2PTg2MQ"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODY2NT04Njcz"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 3",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODYyPTg2OA"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODU5NT04NjAz"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 4",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODg3PTg5Ng"
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODY3OT04Njg3"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 5",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTE5PTkyNg"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODYwOT04NjE3"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 6",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTI4PTkzNw"
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODY5Mz04NzAx"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 7",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQ1PTk1Mw"
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODYyMz04NjMx"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 8",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTYyPTk3MQ"
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODcwNz04NzE1"
 },
 {
 "post": "Agatha All Along (2024)",
-"button label": "Episode 9",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODYzNz04NjQ1"
+},
+{
+"post": "Agatha All Along (2024)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODcyMT04NzI5"
+},
+{
+"post": "Agatha All Along (2024)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODY1MT04NjU5"
+},
+{
+"post": "Agatha All Along (2024)",
+"button label": "COMBINED FILES",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTg0PTk1MQ"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODczNj04NzQz"
 },
 {
 "post": "What If...? season 3 (2024)",
-"button label": "Episode 1",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA1MT0xMDYw"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODc2Mj04Nzcy"
 },
 {
 "post": "What If...? season 3 (2024)",
-"button label": "Episode 2",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA3Mz0xMDgy"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODc3Mz04Nzgz"
 },
 {
 "post": "What If...? season 3 (2024)",
-"button label": "Episode 3",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA4Mz0xMDkx"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODc4ND04Nzk0"
 },
 {
 "post": "What If...? season 3 (2024)",
-"button label": "Episode 4",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA5Nj0xMTAz"
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODc5NT04ODA1"
 },
 {
 "post": "What If...? season 3 (2024)",
-"button label": "Episode 5",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTE1Mj0xMTYw"
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODgwNj04ODE2"
 },
 {
 "post": "What If...? season 3 (2024)",
-"button label": "Episode 6",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTE2NT0xMTcz"
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODgxNz04ODI3"
 },
 {
 "post": "What If...? season 3 (2024)",
-"button label": "Episode 7",
+"button label": "COMBINED FILES",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEyMj0xMTMx"
-},
-{
-"post": "What If...? season 3 (2024)",
-"button label": "Episode 8",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEzMz0xMTQy"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODgzMD04ODM1"
 },
 {
 "post": "Captain America: Brave New World (2025)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTM3MT0xMzc4"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODg2ND04ODcz"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 1",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTIyNz0xMjM2"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODk0OT04OTU3"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 2",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTIzNz0xMjQ2"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTAzMz05MDQx"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 3",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTI1Nj0xMjY1"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODk2Mz04OTcx"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 4",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTI3OT0xMjg4"
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTA0Nz05MDU1"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 5",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTMwMD0xMzA5"
+"button label": "720p x265",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTEwMz05MTEx"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 6",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTMyMD0xMzI5"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODk3Nz04OTg1"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 7",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTM1MT0xMzU5"
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTA2MT05MDY5"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 8",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTM2Mj0xMzY5"
+"button label": "720p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTExNz05MTI1"
 },
 {
 "post": "Daredevil: Born Again S01 (2025)",
-"button label": "Episode 9",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLODk5MT04OTk5"
+},
+{
+"post": "Daredevil: Born Again S01 (2025)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTA3NT05MDgz"
+},
+{
+"post": "Daredevil: Born Again S01 (2025)",
+"button label": "1080p x265",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTEzMT05MTM5"
+},
+{
+"post": "Daredevil: Born Again S01 (2025)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTAwNT05MDEz"
+},
+{
+"post": "Daredevil: Born Again S01 (2025)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTA4OT05MDk3"
+},
+{
+"post": "Daredevil: Born Again S01 (2025)",
+"button label": "1080p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTE0NT05MTUz"
+},
+{
+"post": "Daredevil: Born Again S01 (2025)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTAxOT05MDI3"
+},
+{
+"post": "Daredevil: Born Again S01 (2025)",
+"button label": "COMBINED FILES",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTQxMD0xNDE4"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTE2MD05MTY1"
 },
 {
 "post": "Thunderbolts* (2025)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTU0Mz0xNTUw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTI3OT05Mjg4"
 },
 {
 "post": "Ironheart S01 (2025)",
-"button label": "Episode 1",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTQ4Mz0xNDkx"
+"button label": "360p x264",
+"audio": "Tamil, Telugu, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQzNz05NDQ1"
 },
 {
 "post": "Ironheart S01 (2025)",
-"button label": "Episode 2",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTQ5Mz0xNTAy"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTMzOD05MzQ2"
 },
 {
 "post": "Ironheart S01 (2025)",
-"button label": "Episode 3",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTUwMz0xNTEy"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTM5Mj05NDAw"
 },
 {
 "post": "Ironheart S01 (2025)",
-"button label": "Episode 4",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTUxMz0xNTIx"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTM0Nz05MzU1"
 },
 {
 "post": "Ironheart S01 (2025)",
-"button label": "Episode 5",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTUyMj0xNTMx"
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQwMT05NDA5"
 },
 {
 "post": "Ironheart S01 (2025)",
-"button label": "Episode 6",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTM1Nj05MzY0"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQxMD05NDE4"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "720p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQ0Nj05NDU0"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTM2NT05Mzcz"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQxOT05NDI3"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTM3ND05Mzgy"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQyOD05NDM2"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "1080p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQ1NT05NDYz"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTM4Mz05Mzkx"
+},
+{
+"post": "Ironheart S01 (2025)",
+"button label": "COMBINED FILES",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTUzMj0xNTQx"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQ2Nz05NDcy"
 },
 {
 "post": "The Fantastic Four: First Steps (2025)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTYxMz0xNjIx"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTQ5ND05NTAz"
 },
 {
 "post": "Eyes of Wakanda S01 (2025)",
-"button label": "720p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTU3Mj0xNTc4"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTU0Nj05NTUy"
 },
 {
 "post": "Eyes of Wakanda S01 (2025)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTU4Nj0xNTky"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTU1Mz05NTU5"
 },
 {
 "post": "Eyes of Wakanda S01 (2025)",
-"button label": "1080p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTU3OT0xNTg1"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTU2MD05NTY2"
 },
 {
 "post": "Eyes of Wakanda S01 (2025)",
-"button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTYwMD0xNjA2"
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTU2Nz05NTcz"
 },
 {
 "post": "Eyes of Wakanda S01 (2025)",
-"button label": "S01 Combined",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTU3ND05NTgw"
+},
+{
+"post": "Eyes of Wakanda S01 (2025)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTU4MT05NTg3"
+},
+{
+"post": "Eyes of Wakanda S01 (2025)",
+"button label": "COMBINED FILES",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTU5Mz0xNTk5"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTU4OT05NTk4"
 },
 {
 "post": "Marvel Zombies S01 (2025)",
-"button label": "720p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTYzNT0xNjQx"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTYyMD05NjI2"
 },
 {
 "post": "Marvel Zombies S01 (2025)",
-"button label": "720p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTY1MD0xNjU2"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTYyNz05NjMz"
 },
 {
 "post": "Marvel Zombies S01 (2025)",
-"button label": "1080p",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTY0Mj0xNjQ4"
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTYzND05NjQw"
 },
 {
 "post": "Marvel Zombies S01 (2025)",
-"button label": "1080p 10bit",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTY1Nz0xNjYz"
-},
-{
-"post": "Wonder Man S01 (2026)",
-"button label": "480p H264",
-"audio": "Hindi, English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTk5Nj0yMDA1"
-},
-{
-"post": "Wonder Man S01 (2026)",
-"button label": "720p 10bit",
+"button label": "1080p x264",
 "audio": "English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTk2Nj0xOTc1"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTY0MT05NjQ3"
 },
 {
-"post": "Wonder Man S01 (2026)",
-"button label": "720p H264",
-"audio": "Hindi, English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjAwNj0yMDE1"
-},
-{
-"post": "Wonder Man S01 (2026)",
-"button label": "1080p 10bit",
+"post": "Marvel Zombies S01 (2025)",
+"button label": "2160p x265",
 "audio": "English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTk3Nj0xOTg1"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTY0OT05NjU1"
+},
+{
+"post": "Marvel Zombies S01 (2025)",
+"button label": "COMBINED FILES",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTY1Nj05NjY0"
 },
 {
 "post": "Wonder Man S01 (2026)",
-"button label": "1080p JHS H265",
-"audio": "Hindi, English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjAxNj0yMDI1"
-},
-{
-"post": "Wonder Man S01 (2026)",
-"button label": "1080p H264",
+"button label": "480p x264",
 "audio": "English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTk0ND0xOTUz"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTY4ND05Njk0"
 },
 {
 "post": "Wonder Man S01 (2026)",
-"button label": "1080p H265",
-"audio": "Hindi, English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTk1ND0xOTYz"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTc0Mj05NzUy"
 },
 {
 "post": "Wonder Man S01 (2026)",
-"button label": "1080p HEVC 10bit",
+"button label": "720p x265",
 "audio": "English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTk4Nj0xOTk1"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTY5NT05NzA1"
 },
 {
 "post": "Wonder Man S01 (2026)",
-"button label": "2160p H265",
-"audio": "Hindi, English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjAyNj0yMDM1"
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTc1Mz05NzYz"
+},
+{
+"post": "Wonder Man S01 (2026)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTcwNj05NzE2"
+},
+{
+"post": "Wonder Man S01 (2026)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTc2ND05Nzc0"
+},
+{
+"post": "Wonder Man S01 (2026)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTcxNz05NzI3"
+},
+{
+"post": "Wonder Man S01 (2026)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTc3NT05Nzg1"
+},
+{
+"post": "Wonder Man S01 (2026)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTcyOD05NzM4"
+},
+{
+"post": "Wonder Man S01 (2026)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTc4Nj05Nzk2"
+},
+{
+"post": "Wonder Man S01 (2026)",
+"button label": "2160p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTc5Nz05ODA3"
+},
+{
+"post": "Wonder Man S01 (2026)",
+"button label": "COMBINED FILES",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTgwOD05ODE1"
 },
 {
 "post": "Daredevil: Born Again S02 (2026)",
-"button label": "Episode 1",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjA0OT0yMDU4"
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTgzMz05ODQz"
 },
 {
 "post": "Daredevil: Born Again S02 (2026)",
-"button label": "Episode 2",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjA2MD0yMDY5"
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTkwMD05OTEw"
 },
 {
 "post": "Daredevil: Born Again S02 (2026)",
-"button label": "Episode 3",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjA3MD0yMDc4"
+"button label": "480p x264",
+"audio": "Tamil, Telugu, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTk1NT05OTY1"
 },
 {
 "post": "Daredevil: Born Again S02 (2026)",
-"button label": "Episode 4",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjA5ND0yMTAz"
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTg0ND05ODU0"
 },
 {
 "post": "Daredevil: Born Again S02 (2026)",
-"button label": "Episode 5",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjEwND0yMTEz"
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTkxMT05OTIx"
 },
 {
 "post": "Daredevil: Born Again S02 (2026)",
-"button label": "Episode 6",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjExND0yMTIz"
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTg1NT05ODY1"
 },
 {
 "post": "Daredevil: Born Again S02 (2026)",
-"button label": "Episode 7",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjE2MT0yMTY5"
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTkyMj05OTMy"
 },
 {
 "post": "Daredevil: Born Again S02 (2026)",
-"button label": "Episode 8",
+"button label": "720p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTk2Nj05OTc2"
+},
+{
+"post": "Daredevil: Born Again S02 (2026)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTg2Nj05ODc2"
+},
+{
+"post": "Daredevil: Born Again S02 (2026)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTkzMz05OTQz"
+},
+{
+"post": "Daredevil: Born Again S02 (2026)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTg3Nz05ODg3"
+},
+{
+"post": "Daredevil: Born Again S02 (2026)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTk0ND05OTU0"
+},
+{
+"post": "Daredevil: Born Again S02 (2026)",
+"button label": "1080p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTk3Nz05OTg3"
+},
+{
+"post": "Daredevil: Born Again S02 (2026)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTg4OD05ODk4"
+},
+{
+"post": "Daredevil: Born Again S02 (2026)",
+"button label": "COMBINED FILES",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjIxMT0yMjIw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTk4OD05OTk1"
 },
 {
 "post": "The Punisher: One Last Kill (2026)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjIyNT0yMjMy"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAwMDI9MTAwMTM="
 },
 {
 "post": "Spider-Man: Brand New Day (2026)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDUxNT00NTI0"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAxNjA9MTAxNjk"
 },
 {
 "post": "X-Men (2000)",
@@ -2679,7 +3621,13 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Daredevil season 1 (2015)",
-"button label": "480p",
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA4OTA9MTA4OTk"
+},
+{
+"post": "Daredevil season 1 (2015)",
+"button label": "480p x264",
 "audio": "English, Hindi",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjUxMT0yNTIw"
 },
@@ -2697,9 +3645,27 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Daredevil season 1 (2015)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA5MDg9MTA5MTc"
+},
+{
+"post": "Daredevil season 1 (2015)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA5NDQ9MTA5NTM"
+},
+{
+"post": "Daredevil season 1 (2015)",
 "button label": "1080p x265",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjMwND0yMzEz"
+},
+{
+"post": "Daredevil season 1 (2015)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjMzOD0yMzQ3"
 },
 {
 "post": "Daredevil season 1 (2015)",
@@ -2709,19 +3675,25 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Daredevil season 1 (2015)",
-"button label": "1080p x265",
+"button label": "1080p x264",
 "audio": "English, Hindi",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjMzOD0yMzQ3"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA5NjI9MTA5NzE"
+},
+{
+"post": "Daredevil season 1 (2015)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA5MjY9MTA5MzU"
 },
 {
 "post": "Jessica Jones season 1 (2015)",
-"button label": "480p",
+"button label": "480p x264",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjYzMD0yNjM5"
 },
 {
 "post": "Jessica Jones season 1 (2015)",
-"button label": "480p",
+"button label": "480p x264",
 "audio": "English, Hindi",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjY1NT0yNjY0"
 },
@@ -2733,13 +3705,55 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Jessica Jones season 1 (2015)",
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA2NjI9MTA2NzE"
+},
+{
+"post": "Jessica Jones season 1 (2015)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA1NTU9MTA1NjQ"
+},
+{
+"post": "Jessica Jones season 1 (2015)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA2NDQ9MTA2NTM"
+},
+{
+"post": "Jessica Jones season 1 (2015)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA1NzQ9MTA1ODM"
+},
+{
+"post": "Jessica Jones season 1 (2015)",
 "button label": "1080p x265",
 "audio": "English, Hindi",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjY3Mj0yNjgx"
 },
 {
+"post": "Jessica Jones season 1 (2015)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA2ODI9MTA2OTE"
+},
+{
+"post": "Jessica Jones season 1 (2015)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA1OTI9MTA2MDE"
+},
+{
 "post": "Daredevil season 2 (2016)",
-"button label": "480p",
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA5ODI9MTA5OTE"
+},
+{
+"post": "Daredevil season 2 (2016)",
+"button label": "480p x264",
 "audio": "English, Hindi",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjU0Mz0yNTUy"
 },
@@ -2757,9 +3771,27 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Daredevil season 2 (2016)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEwMDA9MTEwMDk"
+},
+{
+"post": "Daredevil season 2 (2016)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEwNTQ9MTEwNjM"
+},
+{
+"post": "Daredevil season 2 (2016)",
 "button label": "1080p x265",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjM4OT0yMzk4"
+},
+{
+"post": "Daredevil season 2 (2016)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjQ0Mz0yNDUy"
 },
 {
 "post": "Daredevil season 2 (2016)",
@@ -2769,9 +3801,9 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Daredevil season 2 (2016)",
-"button label": "1080p x265",
-"audio": "English, Hindi",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjQ0Mz0yNDUy"
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEwMTg9MTEwMjc"
 },
 {
 "post": "Luke Cage season 1 (2016)",
@@ -2789,7 +3821,13 @@ window.BACKUP_DATA = {
 "post": "Luke Cage season 1 (2016)",
 "button label": "720p x265",
 "audio": "English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjkxNz0yOTI"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzc0OD0zNzU3"
+},
+{
+"post": "Luke Cage season 1 (2016)",
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTExNjc9MTExNzY"
 },
 {
 "post": "Luke Cage season 1 (2016)",
@@ -2799,9 +3837,27 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Luke Cage season 1 (2016)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTExODU9MTExOTQ"
+},
+{
+"post": "Luke Cage season 1 (2016)",
 "button label": "1080p x265",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjk1MT0yOTYw"
+},
+{
+"post": "Luke Cage season 1 (2016)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEyMjE9MTEyMzA"
+},
+{
+"post": "Luke Cage season 1 (2016)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEyMDM9MTEyMTI"
 },
 {
 "post": "Iron Fist season 1 (2017)",
@@ -2826,6 +3882,12 @@ window.BACKUP_DATA = {
 "button label": "1080p x265",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzEyND0zMTMz"
+},
+{
+"post": "Iron Fist season 1 (2017)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEyNzc9MTEyODY"
 },
 {
 "post": "The Defenders (2017)",
@@ -2888,6 +3950,12 @@ window.BACKUP_DATA = {
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzM0MT0zMzUw"
 },
 {
+"post": "The Punisher season 1 (2017)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA1MzQ9MTA1NDM"
+},
+{
 "post": "Jessica Jones season 2 (2018)",
 "button label": "480p x264",
 "audio": "English",
@@ -2895,7 +3963,7 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Jessica Jones season 2 (2018)",
-"button label": "480p",
+"button label": "480p x264",
 "audio": "English, Hindi",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjcyMz0yNzMy"
 },
@@ -2913,6 +3981,18 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Jessica Jones season 2 (2018)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA3Mzg9MTA3NDc"
+},
+{
+"post": "Jessica Jones season 2 (2018)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA3MDI9MTA3MTE"
+},
+{
+"post": "Jessica Jones season 2 (2018)",
 "button label": "1080p x265",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjc0MD0yNzQ5"
@@ -2924,8 +4004,26 @@ window.BACKUP_DATA = {
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjc1Nz0yNzY2"
 },
 {
+"post": "Jessica Jones season 2 (2018)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA3MjA9MTA3Mjk"
+},
+{
+"post": "Jessica Jones season 2 (2018)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA3NTY9MTA3NjU"
+},
+{
+"post": "Jessica Jones season 2 (2018)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA3NzQ9MTA3ODM"
+},
+{
 "post": "Luke Cage season 2 (2018)",
-"button label": "480p",
+"button label": "480p x264",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzAzNz0zMDQ2"
 },
@@ -2946,6 +4044,18 @@ window.BACKUP_DATA = {
 "button label": "1080p x265",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzAyMD0zMDI5"
+},
+{
+"post": "Luke Cage season 2 (2018)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEyNDA9MTEyNDk"
+},
+{
+"post": "Luke Cage season 2 (2018)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEyNTg9MTEyNjc"
 },
 {
 "post": "Iron Fist season 2 (2018)",
@@ -2969,17 +4079,29 @@ window.BACKUP_DATA = {
 "post": "Iron Fist season 2 (2018)",
 "button label": "1080p x265",
 "audio": "English",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzE4ND0zMTkz"
-},
-{
-"post": "Iron Fist season 2 (2018)",
-"button label": "1080p 10bit",
-"audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzIwNz0zMjE2"
 },
 {
+"post": "Iron Fist season 2 (2018)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEyOTc9MTEzMDY"
+},
+{
+"post": "Iron Fist season 2 (2018)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEzMTI9MTEzMjE"
+},
+{
 "post": "Daredevil season 3 (2018)",
-"button label": "480p",
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEwNzU9MTEwODQ"
+},
+{
+"post": "Daredevil season 3 (2018)",
+"button label": "480p x264",
 "audio": "English, Hindi",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjU2MD0yNTY5"
 },
@@ -2997,9 +4119,27 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Daredevil season 3 (2018)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEwOTM9MTExMDI"
+},
+{
+"post": "Daredevil season 3 (2018)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTExMjk9MTExMzg"
+},
+{
+"post": "Daredevil season 3 (2018)",
 "button label": "1080p x265",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjQ3Nz0yNDg2"
+},
+{
+"post": "Daredevil season 3 (2018)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjU5ND0yNjAz"
 },
 {
 "post": "Daredevil season 3 (2018)",
@@ -3009,13 +4149,19 @@ window.BACKUP_DATA = {
 },
 {
 "post": "Daredevil season 3 (2018)",
-"button label": "1080p x265",
+"button label": "1080p x264",
 "audio": "English, Hindi",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjU5ND0yNjAz"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTExNDc9MTExNTY"
+},
+{
+"post": "Daredevil season 3 (2018)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTExMTE9MTExMjA"
 },
 {
 "post": "The Punisher season 2 (2019)",
-"button label": "480p",
+"button label": "480p x264",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzQyNj0zNDM1"
 },
@@ -3044,6 +4190,12 @@ window.BACKUP_DATA = {
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMzQwOT0zNDE4"
 },
 {
+"post": "The Punisher season 2 (2019)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA4NzA9MTA4Nzk"
+},
+{
 "post": "Jessica Jones season 3 (2019)",
 "button label": "480p x264",
 "audio": "English",
@@ -3060,6 +4212,18 @@ window.BACKUP_DATA = {
 "button label": "720p x265",
 "audio": "English",
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjc5ND0yODAz"
+},
+{
+"post": "Jessica Jones season 3 (2019)",
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA3OTQ9MTA4MDM"
+},
+{
+"post": "Jessica Jones season 3 (2019)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA4MTI9MTA4MjE"
 },
 {
 "post": "Jessica Jones season 3 (2019)",
@@ -3080,58 +4244,208 @@ window.BACKUP_DATA = {
 "link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMjkwMD0yOTA5"
 },
 {
-"post": "VisionQuest S01 (2026)",
-"button label": "Episode 1",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDg3Nj00ODgz"
+"post": "Jessica Jones season 3 (2019)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA4MzA9MTA4Mzk"
 },
 {
-"post": "VisionQuest S01 (2026)",
-"button label": "Episode 2",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNDg4ND00ODkx"
-},
-{
-"post": "VisionQuest S01 (2026)",
-"button label": "Episode 3",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTE5OT01MjA4"
-},
-{
-"post": "VisionQuest S01 (2026)",
-"button label": "Episode 4",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTIxMD01MjE4"
-},
-{
-"post": "VisionQuest S01 (2026)",
-"button label": "Episode 5",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTU2ND01NTcz"
-},
-{
-"post": "VisionQuest S01 (2026)",
-"button label": "Episode 6",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNTU3ND01NTgz"
-},
-{
-"post": "VisionQuest S01 (2026)",
-"button label": "Episode 7",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjAyOT02MDM4"
-},
-{
-"post": "VisionQuest S01 (2026)",
-"button label": "Episode 8",
-"audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjQ3MT02NDgw"
+"post": "Jessica Jones season 3 (2019)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA4NDg9MTA4NTc"
 },
 {
 "post": "Avengers Endgame: Encore (2026)",
 "button label": "Download",
 "audio": "",
-"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLNjczMT02NzQw"
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAyNTE9MTAyNjA"
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "480p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAyODY9MTAyOTY="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "480p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzNTI9MTAzNjI="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "480p x264",
+"audio": "Tamil, Telugu, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA0MDc9MTA0MTc="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAyOTc9MTAzMDc="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "720p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzNjM9MTAzNzM="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "720p x265",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA0NDI9MTA0NTI="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "720p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzMDg9MTAzMTg="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "720p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzNzQ9MTAzODQ="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "720p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA0MTg9MTA0Mjg="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzMTk9MTAzMjk="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "1080p x265",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzODU9MTAzOTU="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "1080p x265",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA0NTM9MTA0NjM="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzMzA9MTAzNDA="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "1080p x264",
+"audio": "English, Hindi",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzOTY9MTA0MDY="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "1080p x264",
+"audio": "Tamil, Telugu, Hindi, English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA0Mjk9MTA0Mzk="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "2160p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAzNDE9MTAzNTE="
+},
+{
+"post": "VisionQuest S01 (2026)",
+"button label": "COMBINED FILES",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTA0NzA9MTA0Nzc"
+},
+{
+"post": "Fantastic Four (2005)",
+"button label": "Download",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTE3Mj05MTgx"
+},
+{
+"post": "Fantastic Four: Rise of the Silver Surfer (2007)",
+"button label": "Download",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTE5OD05MjA3"
+},
+{
+"post": "Fantastic Four (2015)",
+"button label": "Download",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLOTIyMj05MjMx"
+},
+{
+"post": "Avengers: Doomsday (2026)",
+"button label": "Download",
+"audio": "",
+"link": "https://telegram.me/+HZ4FUd6QAVZiYzhl"
+},
+{
+"post": "Your Friendly Neighborhood Spider-Man (2025)",
+"button label": "480p x264 ",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAwMzQ9MTAwNDI"
+},
+{
+"post": "Your Friendly Neighborhood Spider-Man (2025)",
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAwNDk9MTAwNTc"
+},
+{
+"post": "Your Friendly Neighborhood Spider-Man (2025)",
+"button label": "720p x264 ",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAwNjQ9MTAwNzI"
+},
+{
+"post": "Your Friendly Neighborhood Spider-Man (2025)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAwODA9MTAwODg"
+},
+{
+"post": "Your Friendly Neighborhood Spider-Man (2025)",
+"button label": "1080p x264",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAwOTU9MTAxMDM"
+},
+{
+"post": "Your Friendly Neighborhood Spider-Man (2025)",
+"button label": "2160p x265 ",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAxMTA9MTAxMTg"
+},
+{
+"post": "Your Friendly Neighborhood Spider-Man (2025)",
+"button label": "COMBINED FILES",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTAxMjY9MTAxMzE"
+},
+{
+"post": "Marvel Recap (2026)",
+"button label": "720p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEzMzg9MTEzNDU"
+},
+{
+"post": "Marvel Recap (2026)",
+"button label": "1080p x265",
+"audio": "English",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEzMzA9MTEzMzc"
+},
+{
+"post": "Marvel Recap (2026)",
+"button label": "COMBINED FILES",
+"audio": "",
+"link": "https://telegram.me/Mcumoviesmibbot?start=FBOLMTEzNTI9MTEzNTY"
 }
 ],
 "sections": [
@@ -3220,7 +4534,15 @@ window.BACKUP_DATA = {
 "color": "Dark Red",
 "home order": "11",
 "show on home": "Yes",
-"also on page": "None",
+"also on page": "X-Men",
+"auto rule": "Manual"
+},
+{
+"section name": "Fantastic Four Movies",
+"color": "Blue",
+"home order": "12",
+"show on home": "Yes",
+"also on page": "X-Men",
 "auto rule": "Manual"
 }
 ]
